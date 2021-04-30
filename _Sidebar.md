@@ -1,4 +1,4 @@
-<!-- categories start -->
+<!-- categories start open="false" -->
 <details open="true">
   <summary><strong>Layout component</strong> (38)</summary>
 
