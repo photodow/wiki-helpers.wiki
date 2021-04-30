@@ -1,5 +1,5 @@
 <!-- categories start open="false" -->
-<details open="true">
+<details>
   <summary><strong>Layout component</strong> (38)</summary>
 
 - [[CTA block]]
@@ -43,7 +43,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>Service</strong> (2)</summary>
 
 - [[Locale]]
@@ -51,7 +51,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>UI component</strong> (29)</summary>
 
 - [[Accordion]]
@@ -86,7 +86,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>Utility</strong> (5)</summary>
 
 - [[FPO images]]
