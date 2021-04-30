@@ -1,13 +1,26 @@
-<!-- category start --><!-- category end -->
+<!-- category start -->
+`UI component`
+<!-- category end -->
 
 Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum. Vestibulum fringilla imperdiet elit non aliquam. Cras consequat in mi non facilisis. Nam pellentesque ante urna, vitae venenatis sem placerat sit amet. Praesent dignissim tristique lobortis. Donec dignissim est in odio auctor, non ultricies diam bibendum. Nam cursus venenatis rutrum.
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [1. Level 1](#1-level-1)
+  - [1.1 Level 2](#11-level-2)
+- [Callout examples](#callout-examples)
+
+
+<br />
+</details>
+<!-- toc end -->
 
 <details>
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start --><!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
 
 - [[Component name 1]]
 - [[Component name 2]]
@@ -16,9 +29,29 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start -->
+<details>
+  <summary><strong>Used by</strong> (1)</summary><br />
 
-<!-- backlinks start --><!-- backlinks end -->
+ - [[CTA]]
+
+
+<br />
+</details>
+<!-- usedby end -->
+
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (1)</summary><br />
+
+
+**[[CTA]]** (1)
+- <a href="CTA#:~:text=description%20might%20go%20here.%20Card%20link%20Lorem%20ipsum%20dolor%20sit%20amet%2C%20consectetur">description might go here. ***Card link*** Lorem ipsum dolor sit amet, consectetur...</a>
+
+
+<br />
+</details>
+<!-- backlinks end -->
 
 <details>
   <summary><strong>Resources</strong></summary>
