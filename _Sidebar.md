@@ -1,15 +1,6 @@
 <!-- categories start open="false" -->
 <details>
-  <summary><strong>samples</strong> (3)</summary>
-
-- [[Home]]
-- [[_Footer]]
-- [[_Sidebar]]
-
-
-
-</details><details>
-  <summary><strong>samples/Layout component</strong> (38)</summary>
+  <summary><strong>Layout component</strong> (38)</summary>
 
 - [[CTA block]]
 - [[CTA section]]
@@ -53,7 +44,7 @@
 
 
 </details><details>
-  <summary><strong>samples/Service</strong> (2)</summary>
+  <summary><strong>Service</strong> (2)</summary>
 
 - [[Locale]]
 - [[Translation]]
@@ -61,7 +52,7 @@
 
 
 </details><details>
-  <summary><strong>samples/UI component</strong> (29)</summary>
+  <summary><strong>UI component</strong> (29)</summary>
 
 - [[Accordion]]
 - [[Audio player]]
@@ -96,7 +87,7 @@
 
 
 </details><details>
-  <summary><strong>samples/Utility</strong> (5)</summary>
+  <summary><strong>Utility</strong> (5)</summary>
 
 - [[FPO images]]
 - [[Markdown utility]]
