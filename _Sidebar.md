@@ -1,5 +1,5 @@
-<!-- categories start -->
-<details open="true">
+<!-- categories start open="false" -->
+<details>
   <summary><strong>samples</strong> (3)</summary>
 
 - [[Home]]
@@ -8,7 +8,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>samples/Layout component</strong> (38)</summary>
 
 - [[CTA block]]
@@ -52,7 +52,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>samples/Service</strong> (2)</summary>
 
 - [[Locale]]
@@ -60,7 +60,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>samples/UI component</strong> (29)</summary>
 
 - [[Accordion]]
@@ -95,7 +95,7 @@
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>samples/Utility</strong> (5)</summary>
 
 - [[FPO images]]
