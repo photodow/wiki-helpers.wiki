@@ -100,6 +100,8 @@
 </details>
 <!-- categories end -->
 
+---
+
 <details>
   <summary><strong>Storybook</strong></summary>
 
