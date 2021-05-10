@@ -29,16 +29,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
-  <summary><strong>Used by</strong> (1)</summary><br />
-
- - [[CTA]]
-
-
-<br />
-</details>
-<!-- usedby end -->
+<!-- usedby start --><!-- usedby end -->
 
 <!-- backlinks start --><!-- backlinks end -->
 

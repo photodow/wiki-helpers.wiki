@@ -20,9 +20,11 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <!-- toc end -->
 
 <details>
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
 
-- [[CTA]]
+- [[Component name 1]]
+- [[Component name 2]]
+- [[Component name 3]]
 
 <br />
 </details>

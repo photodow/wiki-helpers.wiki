@@ -29,16 +29,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
-  <summary><strong>Used by</strong> (1)</summary><br />
-
- - [[CTA]]
-
-
-<br />
-</details>
-<!-- usedby end -->
+<!-- usedby start --><!-- usedby end -->
 
 <!-- backlinks start --><!-- backlinks end -->
 
@@ -61,13 +52,13 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 ### 1. Level 1
 
-Brief description might go here. Lorem ipsum dolor sit [[CTA]] amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
+Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
 
 {{Scoped image | resize}}
 
 
 #### 1.1 Level 2
-Brief [[CTA]] description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
+Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
 
 {{Scoped image | resize}}
 

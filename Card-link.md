@@ -29,29 +29,9 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
-  <summary><strong>Used by</strong> (1)</summary><br />
+<!-- usedby start --><!-- usedby end -->
 
- - [[CTA]]
-
-
-<br />
-</details>
-<!-- usedby end -->
-
-<!-- backlinks start -->
-<details>
-  <summary><strong>Back links</strong> (1)</summary><br />
-
-
-**[[CTA]]** (1)
-- <a href="CTA#:~:text=description%20might%20go%20here.%20Card%20link%20Lorem%20ipsum%20dolor%20sit%20amet%2C%20consectetur">description might go here. ***Card link*** Lorem ipsum dolor sit amet, consectetur...</a>
-
-
-<br />
-</details>
-<!-- backlinks end -->
+<!-- backlinks start --><!-- backlinks end -->
 
 <details>
   <summary><strong>Resources</strong></summary>
