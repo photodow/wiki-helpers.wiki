@@ -33,7 +33,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 <!-- backlinks start --><!-- backlinks end -->
 
-<details>
+<details id="resources">
   <summary><strong>Resources</strong></summary>
 
 
@@ -106,7 +106,7 @@ function example () { ... }
 
 ### Callout examples
 
-> 👀 &nbsp; Check something out
+> 👀 &nbsp; Check something out<sup>[[r1](#resources)]</sup>
 
 > 🚨 &nbsp; Identify a blocker
 
