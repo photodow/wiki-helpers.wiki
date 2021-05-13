@@ -26,13 +26,13 @@ The [[Content block]] is a core component used to help you build more complex pa
 
  - [[Content block accordion]]
  - [[CTA block]]
- - [[Content block horizontal]]
- - [[Content block cards]]
- - [[Content block media]]
- - [[Content block simple]]
  - [[Content block mixed groups]]
+ - [[Content block cards]]
  - [[Content block segmented]]
- - [[Lead space   block]]
+ - [[Content block media]]
+ - [[Content block horizontal]]
+ - [[Content block simple]]
+ - [[Lead space block]]
  - [[Logo grid]]
 
 
@@ -70,8 +70,8 @@ The [[Content block]] is a core component used to help you build more complex pa
 **[[Content group]]** (1)
 - <a href="Content-group#:~:text=is%20a%20component%20that%20can%20be%20used%20inside%20of%20Content%20block%20level%20component.%20It%20can%20have%201%20or%20more%20children%2C">...is a component that can be used inside of ***Content block*** level component. It can have 1 or more children,...</a>
 
-**[[Lead space   block]]** (1)
-- <a href="Lead-space---block#:~:text=component%20and%20consists%20of%20an%20H1%20above%20a%20Content%20block">...component and consists of an H1 above a ***Content block***</a>
+**[[Lead space block]]** (1)
+- <a href="Lead-space-block#:~:text=component%20and%20consists%20of%20an%20H1%20above%20a%20Content%20block">...component and consists of an H1 above a ***Content block***</a>
 
 **[[Link list]]** (1)
 - <a href="Link-list#:~:text=meant%20to%20be%20used%20off%20to%20the%20side%20of%20a%20main%20Content%20block">...meant to be used off to the side of a main ***Content block***</a>

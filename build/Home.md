@@ -84,12 +84,12 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[Content item horizontal]]
 - [[Content item]]
 - [[Content section]]
-- [[Feature card block   large]]
-- [[Feature card block   medium]]
+- [[Feature card block large]]
+- [[Feature card block medium]]
 - [[Layout]]
-- [[Lead space   block]]
+- [[Lead space block]]
 - [[Lead space]]
-- [[Link list   section]]
+- [[Link list section]]
 - [[Logo grid]]
 - [[Table of contents]]
 - [[Tabs extended media]]
@@ -152,7 +152,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 - [[Filter group]]
 - [[Filter panel]]
-- [[Lead space   search]]
+- [[Lead space search]]
 - [[Single select]]
 
 

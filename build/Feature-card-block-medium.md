@@ -17,9 +17,29 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start -->
+<details>
+  <summary><strong>Used by</strong> (1)</summary><br />
 
-<!-- backlinks start --><!-- backlinks end -->
+ - [[CTA]]
+
+
+<br />
+</details>
+<!-- usedby end -->
+
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (1)</summary><br />
+
+
+**[[Content block media]]** (1)
+- <a href="Content-block-media#:~:text=group%20simple%5D%5D%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block%20medium%20%5B%5BCTA%5D%5D">...group simple, and ends with an optional ***Feature card block medium*** CTA</a>
+
+
+<br />
+</details>
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

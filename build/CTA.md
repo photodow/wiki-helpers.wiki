@@ -27,17 +27,17 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 <details>
   <summary><strong>Used by</strong> (11)</summary><br />
 
- - [[Card section carousel]]
  - [[Card group]]
+ - [[Card section carousel]]
  - [[Content block]]
  - [[Content group]]
+ - [[Feature card block large]]
  - [[Content item]]
  - [[Content section]]
- - [[Feature card block   large]]
  - [[Card in card]]
  - [[Masthead L0]]
- - [[Link list]]
  - [[Quote]]
+ - [[Link list]]
 
 
 <br />
@@ -70,8 +70,8 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 **[[Content item]]** (1)
 - <a href="Content-item#:~:text=consisting%20of%20a%20heading%2C%20media%2C%20copy%2C%20and%20CTA">...consisting of a heading, media, copy, and ***CTA***</a>
 
-**[[Feature card block   large]]** (1)
-- <a href="Feature-card-block---large#:~:text=and%20consists%20of%20an%20%5B%5Bimage%5D%5D%2C%20heading%2C%20copy%2C%20and%20CTA">...and consists of an image, heading, copy, and ***CTA***</a>
+**[[Feature card block large]]** (1)
+- <a href="Feature-card-block-large#:~:text=and%20consists%20of%20an%20%5B%5Bimage%5D%5D%2C%20heading%2C%20copy%2C%20and%20CTA">...and consists of an image, heading, copy, and ***CTA***</a>
 
 
 <br />

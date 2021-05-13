@@ -19,7 +19,16 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start -->
+<details>
+  <summary><strong>Used by</strong> (1)</summary><br />
+
+ - [[Lead space search]]
+
+
+<br />
+</details>
+<!-- usedby end -->
 
 <!-- backlinks start --><!-- backlinks end -->
 
