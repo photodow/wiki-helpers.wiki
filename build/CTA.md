@@ -12,7 +12,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->8<!-- dependencyCount end -->)</summary><br />
 
 - [[Link with icon]]
-- [[Feature card]]
+- [[Feature card block medium]]
 - [[Card link]]
 - [[Button group]]
 - [[Card]]
@@ -25,19 +25,18 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (12)</summary><br />
+  <summary><strong>Used by</strong> (11)</summary><br />
 
- - [[Card group]]
  - [[Card section carousel]]
+ - [[Card group]]
  - [[Content block]]
  - [[Content group]]
  - [[Content item]]
- - [[Feature card block   large]]
  - [[Content section]]
+ - [[Feature card block   large]]
  - [[Card in card]]
- - [[Feature card]]
- - [[Link list]]
  - [[Masthead L0]]
+ - [[Link list]]
  - [[Quote]]
 
 

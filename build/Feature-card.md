@@ -9,19 +9,16 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 <!-- toc start --><!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
-
-- [[CTA]]
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
 </details>
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (2)</summary><br />
+  <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[Feature card block   medium]]
- - [[CTA]]
 
 
 <br />

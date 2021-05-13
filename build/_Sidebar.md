@@ -1,5 +1,5 @@
-[[Home]]  
-[[Resources]]
+— [[Home]]  
+— [[Resources]]
 
 <!-- categories start open="false" -->
 <details>
