@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The Layout core component helps us to layout our different components with a more standard approach using Carbon’s 2x grid <sup>[[r2](#resources)]</sup> and pre-approved layout types.
@@ -21,9 +21,9 @@ The Layout core component helps us to layout our different components with a mor
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[Content block]]
- - [[Content group banner]]
  - [[Content section]]
  - [[Table of contents]]
+ - [[Content group banner]]
 
 
 <br />

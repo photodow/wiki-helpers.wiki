@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 [[Content block horizontal]] is a decorator block component for displaying [[Content item horizontal]] components in the children container of the [[Content Block]] as a list.

@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 [[Content block cards]] is a decorator block component that allows adopters to display the [[Card group]] inside the [[Content block]] children container.

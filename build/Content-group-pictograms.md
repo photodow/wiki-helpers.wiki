@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content group pictograms]] component can be used within a [[Content block]]. It includes [[Content group]] with any number of [[Pictogram item]]s nested.

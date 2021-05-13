@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Callout]] component is a core component meant to offset and call attention to a piece of content within the page by setting it apart using a high-contrast moment.

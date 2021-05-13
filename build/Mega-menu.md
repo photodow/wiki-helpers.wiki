@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Mega menu]] is a component that is used in tandem with the [[Masthead L0]] to help customers navigate throughout the IBM.com experience. The [[Mega menu]] is designed to handle large amounts of navigation items, and other various types of content to aid in the user’s journey.

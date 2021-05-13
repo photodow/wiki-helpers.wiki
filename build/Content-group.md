@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content group]] is a component that can be used inside of [[Content block]] level component. It can have 1 or more children, but generally only one type of child should be used within this component.
@@ -21,12 +21,12 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[Content block segmented]]
- - [[Content group banner]]
- - [[Content group cards]]
+ - [[Content group pictograms]]
  - [[Content group simple]]
  - [[Feature card block   medium]]
- - [[Content group pictograms]]
+ - [[Content group cards]]
+ - [[Content group banner]]
+ - [[Content block segmented]]
 
 
 <br />

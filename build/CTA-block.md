@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[CTA block]] generally is used as a navigational component to help guide the user towards a next step of action. The [[CTA]] has a couple different ways to show these actions including via a primary [[Button]], list of [[Content items]] or the [[Link list]] component.

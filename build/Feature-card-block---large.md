@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Feature card block large]] is a decorator component and consists of an [[image]], heading, copy, and [[CTA]]. 

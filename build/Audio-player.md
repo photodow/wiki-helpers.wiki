@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 This [[Audio player]] is for embedding within the page. The component should be positioned close to title, description, and other relevant information to set context.

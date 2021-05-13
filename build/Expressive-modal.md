@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Expressive modal]] is more or less a theming of Carbon’s modal <sup>[[r2](#resources)]</sup> to increase readability and reduce strain for more expressive or editorial environments.

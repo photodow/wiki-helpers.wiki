@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 The cookies component is present on every page of IBM.com and allows the user to handle how their cookies how handled throughout their experience.

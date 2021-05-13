@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Tag group]] is a component that is utilized within IBM.com for grouping two or more tag components together within a wrapping list.

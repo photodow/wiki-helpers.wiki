@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 The [[Landscape notification]] is a component that pops up in certain scenarios where we the UI breaks on landscape oriented browsers.

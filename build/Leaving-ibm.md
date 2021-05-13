@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Leaving IBM]] component is a modal that pops up when a user clicks a non IBM.com external link to notify them that privacy policies maybe changing, and to help set better expectations.

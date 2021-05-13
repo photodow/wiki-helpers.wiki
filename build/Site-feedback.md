@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 The [[Site feedback]] component is present on every page of IBM.com that allows users to provide feedback, and allows us to collect NPS scores across the user's journey.

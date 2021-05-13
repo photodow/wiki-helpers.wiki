@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[CTA Section]] which depends on the [[CTA block]] is typically used at the end of the page to help guide the user toward a next step of action.

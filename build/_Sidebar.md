@@ -3,17 +3,7 @@
 
 <!-- categories start open="false" -->
 <details>
-  <summary><strong>wiki samples</strong> (4)</summary>
-
-- [[Home]]
-- [[Resources]]
-- [[_Sidebar]]
-- [[_fs template]]
-
-
-
-</details><details>
-  <summary><strong>wiki samplesDesign guideline drafts</strong> (7)</summary>
+  <summary><strong>Design guideline drafts</strong> (7)</summary>
 
 - [[2x Grid formula]]
 - [[Character count standards]]
@@ -26,14 +16,14 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesDesign office hours</strong> (1)</summary>
+  <summary><strong>Design office hours</strong> (1)</summary>
 
 - [[Design Office Hours]]
 
 
 
 </details><details>
-  <summary><strong>wiki samplesDesign only</strong> (9)</summary>
+  <summary><strong>Design only</strong> (9)</summary>
 
 - [[Accordion]]
 - [[Audio player]]
@@ -48,7 +38,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesFeature flag</strong> (4)</summary>
+  <summary><strong>Feature flag</strong> (4)</summary>
 
 - [[Callout data]]
 - [[Content block accordion]]
@@ -58,7 +48,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesLayout component</strong> (34)</summary>
+  <summary><strong>Layout component</strong> (34)</summary>
 
 - [[CTA block]]
 - [[CTA section]]
@@ -98,7 +88,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesPublishing guidelines</strong> (4)</summary>
+  <summary><strong>Publishing guidelines</strong> (4)</summary>
 
 - [[2020 website content publishing process]]
 - [[Carbon for IBM]]
@@ -108,7 +98,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesService</strong> (2)</summary>
+  <summary><strong>Service</strong> (2)</summary>
 
 - [[Locale]]
 - [[Translation]]
@@ -116,7 +106,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesUI component</strong> (27)</summary>
+  <summary><strong>UI component</strong> (27)</summary>
 
 - [[Back to top]]
 - [[Button group]]
@@ -149,7 +139,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesUnder construction</strong> (4)</summary>
+  <summary><strong>Under construction</strong> (4)</summary>
 
 - [[Filter group]]
 - [[Filter panel]]
@@ -159,7 +149,7 @@
 
 
 </details><details>
-  <summary><strong>wiki samplesUtility</strong> (4)</summary>
+  <summary><strong>Utility</strong> (4)</summary>
 
 - [[Markdown utility]]
 - [[Same height utility]]

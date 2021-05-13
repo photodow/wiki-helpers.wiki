@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content block]] is a core component used to help you build more complex patterns by being placed within [[Content section]].
@@ -24,16 +24,16 @@ The [[Content block]] is a core component used to help you build more complex pa
 <details>
   <summary><strong>Used by</strong> (10)</summary><br />
 
- - [[Content block accordion]]
- - [[Content block cards]]
- - [[Content block horizontal]]
- - [[Content block media]]
- - [[Content block mixed groups]]
- - [[Content block segmented]]
- - [[Content block simple]]
  - [[CTA block]]
+ - [[Content block horizontal]]
+ - [[Content block cards]]
+ - [[Content block mixed groups]]
+ - [[Content block media]]
+ - [[Content block accordion]]
+ - [[Content block simple]]
  - [[Lead space   block]]
  - [[Logo grid]]
+ - [[Content block segmented]]
 
 
 <br />

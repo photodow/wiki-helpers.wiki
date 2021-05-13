@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Footer]] is a component that appears at the bottom of every page. 

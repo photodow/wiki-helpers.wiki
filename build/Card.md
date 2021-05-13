@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> component and adds an opinionated hierarchy of content to it. Most often it is used as a clickable tile, or [[Card link]] with or without an [[Image]] and just an icon for its call to action.
@@ -29,8 +29,8 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Card link]]
  - [[CTA]]
+ - [[Card link]]
 
 
 <br />

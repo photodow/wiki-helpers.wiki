@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 This [[Quote]] is a block level component meant to share a snippet of something someone said. This format is a freestanding quote. It hangs the quotations marks, and has different options to handle translations.

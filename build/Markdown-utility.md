@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesUtility`
+`Utility`
 <!-- category end -->
 
 The Markdown Utility is a light text formatting utility that will convert a limited set of markdown to valid HTML markup. Each markdown conversion option can be turned on or off.
@@ -24,9 +24,9 @@ By default, this utility will use Carbon Classes and strips out extraneous HTML 
  - [[Footnotes]]
  - [[Content block]]
  - [[Content group]]
+ - [[Content item]]
  - [[Content item horizontal]]
  - [[Card]]
- - [[Content item]]
 
 
 <br />

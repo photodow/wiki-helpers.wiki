@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesUtility`
+`Utility`
 <!-- category end -->
 
 The Same Height Utility is a DOM height detection utility that will determine the largest container height in a series of DOM elements, then set all to match the greatest height.

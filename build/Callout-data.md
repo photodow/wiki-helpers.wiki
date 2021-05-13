@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesFeature flag`
+`Feature flag`
 <!-- category end -->
 
 [[Callout data]] depends on the [[Callout]] component to emphasize a data point in a big way.

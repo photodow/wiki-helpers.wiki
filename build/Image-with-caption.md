@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 This component wraps the responsive [[Image]] component we’ve built and provides it with a caption, and option to zoom in to see a larger and clearer version of the image.
@@ -21,13 +21,13 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 <details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
- - [[Content block segmented]]
+ - [[CTA block]]
  - [[Content block simple]]
  - [[Content group simple]]
- - [[CTA block]]
+ - [[Content item]]
  - [[Lead space   block]]
  - [[Lead space]]
- - [[Content item]]
+ - [[Content block segmented]]
 
 
 <br />

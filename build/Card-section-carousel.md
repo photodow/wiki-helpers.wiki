@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Card section carousel]] combines the [[Content section]], [[Carousel]] components, and [[CTA]] [[Card]]s into a single section decorator that is made up of [[Card]]s for the user to page throw.

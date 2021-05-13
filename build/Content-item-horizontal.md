@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 [[Content item horizontal]] is a component for displaying basic text elements and [[CTA]]s.

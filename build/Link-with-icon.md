@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Link with icon]] is a Carbon link <sup>[[r2](#resources)]</sup> that includes an icon, available from Carbon icons <sup>[[r3](#resources)]</sup>.
@@ -21,9 +21,9 @@ The [[Link with icon]] is a Carbon link <sup>[[r2](#resources)]</sup> that inclu
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[Locale modal]]
  - [[CTA]]
  - [[Card]]
+ - [[Locale modal]]
 
 
 <br />

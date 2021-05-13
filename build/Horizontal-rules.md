@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 Horizontal rules provide thematic breaks between content.

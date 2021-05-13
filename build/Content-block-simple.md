@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content block simple]] is a decorator of the [[Content block]], which includes a single [[Content item]], optional media ([[Image with caption]] or [[Video]]) and ends with a [[CTA]].

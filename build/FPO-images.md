@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 A collection of For Position Only (FPO) images to be used throughout our example sites, and spec files.

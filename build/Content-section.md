@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content section]] is a core component that can be used as a section level wrapper. It includes a heading and optional children. 
@@ -23,9 +23,9 @@ The [[Content section]] is a core component that can be used as a section level 
 
  - [[CTA section]]
  - [[Card section carousel]]
+ - [[Card section simple]]
  - [[Card section]]
  - [[Card section images]]
- - [[Card section simple]]
  - [[Link list   section]]
 
 

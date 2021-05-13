@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 [[Tabs extended media]] depends on the [[Tabs extended]] component and structures its content using the [[Content item horizontal]] component.

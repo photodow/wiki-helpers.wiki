@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Carousel]] component is a reusable component that can be used in various different situations. It is great when you have a large number of items you want to present, and only a small amount of vertical space to lay it out. It pages through multiple panels of the same type of content upon interaction.

@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content block mixed groups]] component leverages the [[Content block]] as the overall container, and allows only a few opinionated group level components to be included.

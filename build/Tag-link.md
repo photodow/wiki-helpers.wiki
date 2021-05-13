@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 [[Tag link]] is a short visually contained word or two. It usually indicates some sort of category that can be interacted with as a link or a button to take some sort of action upon (e.g. filtering). While heavily influenced by Carbon tag <sup>[[r2](#resources)]</sup>, this component deviates in functionality and some basic visual differences.

@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesFeature flag`
+`Feature flag`
 <!-- category end -->
 
 The [[Content block card static]] is an experimental component extending [[Content block cards]] and adding to it.

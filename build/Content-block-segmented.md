@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content block segmented]] component allows for a lot of content to be present at once. It’s laid out in a way to be easily consumed and understood by its users.

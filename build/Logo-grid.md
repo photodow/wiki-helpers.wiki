@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 [[Logo grid]] is a decorator block level component for displaying images of other company logos in a grid pattern.

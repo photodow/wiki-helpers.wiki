@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Pictogram item]] is a component which distinguishably includes a Carbon pictogram <sup>[[r2](#resources)]</sup>, and a heading, copy, and link via the [[Content item]].

@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Image]] component is a wrapper that at its base adds an image to the page. It allows adopters to pass in multiple images it can render depending on the various breakpoints standardizing the image data model.
@@ -21,9 +21,9 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[Image with caption]]
- - [[Card]]
  - [[Logo grid]]
+ - [[Card]]
+ - [[Image with caption]]
 
 
 <br />

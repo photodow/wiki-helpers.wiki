@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Back to top]] button is a fixed button that when clicked on will navigate the user back up to the top of the page.

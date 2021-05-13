@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 This [[CTA]] (call to action) component allows one to quickly switch between a couple different [[CTA]]s easily based on a given scenario. This makes it easy to offer them all without building that logic every-time, or just as easily limit the number of options for a specific pattern.
@@ -27,18 +27,18 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 <details>
   <summary><strong>Used by</strong> (12)</summary><br />
 
- - [[Card section carousel]]
  - [[Card group]]
+ - [[Card section carousel]]
  - [[Content block]]
  - [[Content group]]
- - [[Content section]]
+ - [[Content item]]
  - [[Feature card block   large]]
+ - [[Content section]]
  - [[Card in card]]
  - [[Feature card]]
  - [[Link list]]
  - [[Masthead L0]]
  - [[Quote]]
- - [[Content item]]
 
 
 <br />

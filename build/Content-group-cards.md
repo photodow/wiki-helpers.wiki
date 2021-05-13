@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content group cards]] is a group level component that can be used multiple within a [[Content block]]. It includes a section heading with any number of [[Card]] components listed below.

@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The content group banners works as a subtle break for an announcement or callout, or it also can be used to sprinkle additional related call to actions throughout the page.

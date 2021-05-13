@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resources)]</sup>, as well as an initial state that includes either a poster image with corresponding meta data where the user clicks to view the video, or an inline link with meta data where the user clicks and will open a [[Lightbox media viewer]] with the embedded Kaltura player <sup>[[r2](#resources)]</sup>.
@@ -23,12 +23,12 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[Content block segmented]]
+ - [[CTA block]]
  - [[Content block simple]]
  - [[Content group simple]]
- - [[CTA block]]
- - [[Lead space   block]]
  - [[Content item]]
+ - [[Lead space   block]]
+ - [[Content block segmented]]
 
 
 <br />

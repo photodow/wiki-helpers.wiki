@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Locale modal]] is a step by step interface that guides the user through selecting and setting a country and language for their experience across IBM.com.

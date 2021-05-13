@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Button group]] is a component that is utilized within IBM.com for grouping one or more Carbon button <sup>[[r2](#resources)]</sup> components together. Width of the buttons will grow/shrink based on the length of the Button content, and the group should match in widths.

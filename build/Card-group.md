@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 [[Cards group]] is a decorator component that allows adopters to display multiple [[Card]] components together in a grid layout.
@@ -22,11 +22,11 @@
 <details>
   <summary><strong>Used by</strong> (5)</summary><br />
 
- - [[Content block cards]]
+ - [[Card section simple]]
  - [[Card section]]
+ - [[Content block cards]]
  - [[Card section images]]
  - [[Content group cards]]
- - [[Card section simple]]
 
 
 <br />

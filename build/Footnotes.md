@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 The [[Footnotes]] component allows the adopter add reference links throughout their page content as an anchor link. These anchor links then launches or navigates them to the list of notes highlighting the item clicked on.

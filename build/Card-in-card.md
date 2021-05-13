@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Card in card]] component decorates our [[Card]] component, and provides [[CTA]] functionality to it. The [[Image]] expands to full width while the [[Card]]’s content lays on the grid over the image. This component is good to use in cases where you want to highlight a piece of content.

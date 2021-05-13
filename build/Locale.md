@@ -1,5 +1,5 @@
 <!-- category start -->
-`wiki samplesService`
+`Service`
 <!-- category end -->
 `Core`
 

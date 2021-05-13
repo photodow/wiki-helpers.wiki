@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Lead space block]] is a decorator component and consists of an H1 above a [[Content block]]. 

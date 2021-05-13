@@ -12,17 +12,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 <!-- categories start open="false" -->
 <details>
-  <summary><strong>wiki samples</strong> (4)</summary>
-
-- [[Home]]
-- [[Resources]]
-- [[_Sidebar]]
-- [[_fs template]]
-
-
-
-</details><details>
-  <summary><strong>wiki samplesDesign guideline drafts</strong> (7)</summary>
+  <summary><strong>Design guideline drafts</strong> (7)</summary>
 
 - [[2x Grid formula]]
 - [[Character count standards]]
@@ -35,14 +25,14 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesDesign office hours</strong> (1)</summary>
+  <summary><strong>Design office hours</strong> (1)</summary>
 
 - [[Design Office Hours]]
 
 
 
 </details><details>
-  <summary><strong>wiki samplesDesign only</strong> (9)</summary>
+  <summary><strong>Design only</strong> (9)</summary>
 
 - [[Accordion]]
 - [[Audio player]]
@@ -57,7 +47,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesFeature flag</strong> (4)</summary>
+  <summary><strong>Feature flag</strong> (4)</summary>
 
 - [[Callout data]]
 - [[Content block accordion]]
@@ -67,7 +57,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesLayout component</strong> (34)</summary>
+  <summary><strong>Layout component</strong> (34)</summary>
 
 - [[CTA block]]
 - [[CTA section]]
@@ -107,7 +97,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesPublishing guidelines</strong> (4)</summary>
+  <summary><strong>Publishing guidelines</strong> (4)</summary>
 
 - [[2020 website content publishing process]]
 - [[Carbon for IBM]]
@@ -117,7 +107,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesService</strong> (2)</summary>
+  <summary><strong>Service</strong> (2)</summary>
 
 - [[Locale]]
 - [[Translation]]
@@ -125,7 +115,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesUI component</strong> (27)</summary>
+  <summary><strong>UI component</strong> (27)</summary>
 
 - [[Back to top]]
 - [[Button group]]
@@ -158,7 +148,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesUnder construction</strong> (4)</summary>
+  <summary><strong>Under construction</strong> (4)</summary>
 
 - [[Filter group]]
 - [[Filter panel]]
@@ -168,7 +158,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 </details><details>
-  <summary><strong>wiki samplesUtility</strong> (4)</summary>
+  <summary><strong>Utility</strong> (4)</summary>
 
 - [[Markdown utility]]
 - [[Same height utility]]

@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesDesign only`
+`Design only`
 <!-- category end -->
 
 The [[Locale change banner]] is a component used when users are forwarded to a page that has a different locale setting than the previous pages or is different from their preferences. 

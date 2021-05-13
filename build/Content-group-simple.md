@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content group simple]] is a decorator of the [[Content group]], which includes an optional media item ([[Image with caption]] or [[Video]]) and [[Content item]]s within the children container. 
@@ -23,8 +23,8 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Content block media]]
  - [[Content block mixed groups]]
+ - [[Content block media]]
 
 
 <br />

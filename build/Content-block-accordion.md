@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesFeature flag`
+`Feature flag`
 <!-- category end -->
 
 The [[Content block accordion]] is made up of a [[Content block]] with an [[Accordion]] as its child. The [[Content block]] headline provides the content with an overarching topic, and the [[Accordion]] allows for a large amount of content to be shown or hidden within a small amount of space within a more specific context of the overarching topic.

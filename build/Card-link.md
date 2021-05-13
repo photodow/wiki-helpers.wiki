@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 [[Card link]] is a decorates [[Card]] by prescribing a specific data content and visual pattern.
@@ -20,8 +20,8 @@
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Locale modal]]
  - [[CTA]]
+ - [[Locale modal]]
 
 
 <br />

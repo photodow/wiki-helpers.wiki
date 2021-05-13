@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is slightly larger in nature, and is designed to stand out and to emphasize a particular call to action.

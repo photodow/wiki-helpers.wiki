@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Masthead L1]] component is an optional navigational pattern for IBM.com that allows adopters to add an additional micro navigation across a topic/category of pages.

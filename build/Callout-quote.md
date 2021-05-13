@@ -1,5 +1,5 @@
 `Decorator` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 This component provides an opportunity to highlight a quote from a given person by decorating both the [[Callout]], and [[Quote]] patterns.

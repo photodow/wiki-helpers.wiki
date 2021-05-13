@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesUI component`
+`UI component`
 <!-- category end -->
 
 The [[Link list]] is a simple enough component where it lists out a collection of links with a descriptive heading. It is typically meant to be used off to the side of a main [[Content block]].
@@ -20,12 +20,12 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[Content block]]
- - [[Content group banner]]
  - [[CTA block]]
- - [[Link list   section]]
- - [[Lead space   block]]
+ - [[Content block]]
  - [[Content item horizontal]]
+ - [[Lead space   block]]
+ - [[Link list   section]]
+ - [[Content group banner]]
 
 
 <br />

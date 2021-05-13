@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`wiki samplesLayout component`
+`Layout component`
 <!-- category end -->
 
 The [[Content item]] component is a commonly used structure and style of content that’s used across many patterns consisting of a heading, media, copy, and [[CTA]].
@@ -23,12 +23,12 @@ The [[Content item]] component is a commonly used structure and style of content
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[Content block card static]]
- - [[Content block segmented]]
+ - [[CTA block]]
  - [[Content block simple]]
  - [[Content group simple]]
- - [[CTA block]]
+ - [[Content block card static]]
  - [[Pictogram item]]
+ - [[Content block segmented]]
 
 
 <br />
