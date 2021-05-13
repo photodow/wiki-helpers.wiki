@@ -18,7 +18,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <br />
 </details>
 <!-- toc end -->
-<a name="resources"></a>
+
 <details>
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
 
@@ -33,7 +33,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 <!-- backlinks start --><!-- backlinks end -->
 
-<details id="resources">
+<details>
   <summary><strong>Resources</strong></summary>
 
 
@@ -106,7 +106,7 @@ function example () { ... }
 
 ### Callout examples
 
-> 👀 &nbsp; Check something out<sup>[[r1](#resources)]</sup>
+> 👀 &nbsp; Check something out
 
 > 🚨 &nbsp; Identify a blocker
 
