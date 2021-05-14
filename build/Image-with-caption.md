@@ -25,8 +25,8 @@ This component wraps the responsive [[Image]] component we’ve built and provid
  - [[Content block segmented]]
  - [[Content block simple]]
  - [[Content group simple]]
- - [[Content item]]
  - [[Lead space block]]
+ - [[Content item]]
  - [[Lead space]]
 
 

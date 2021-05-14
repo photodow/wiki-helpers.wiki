@@ -9,12 +9,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
   <summary><strong>Table of contents</strong></summary><br />
 
 - [1. Level 1](#1-level-1)
-- [1.1 Level 2](#11-level-2)
-    - [Logic](#logic)
-    - [States](#states)
-    - [Data](#data)
-    - [Code](#code)
-    - [Visual example](#visual-example)
+  - [1.1 Level 2](#11-level-2)
 - [Callout examples](#callout-examples)
 
 
