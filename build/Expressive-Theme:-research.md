@@ -8,7 +8,7 @@
     - [Z system persona](#z-system-persona)
     - [Main user journey personas](#main-user-journey-personas)
     - [General workforce within the industry](#general-workforce-within-the-industry)
-- [Accessibility is not just about color contrast and color blindness. It's also about age, vision, cognitive abilities.](#accessibility-is-not-just-about-color-contrast-and-color-blindness-it's-also-about-age,-vision,-cognitive-abilities)
+- [Accessibility is not just about color contrast and color blindness. It's also about age, vision, cognitive abilities.](#accessibility-is-not-just-about-color-contrast-and-color-blindness.-it's-also-about-age,-vision,-cognitive-abilities.)
 - [Base type size](#base-type-size)
     - [General web resources](#general-web-resources)
 - [Component size](#component-size)

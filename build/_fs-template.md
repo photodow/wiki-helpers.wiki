@@ -8,7 +8,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-    - [1. Level 1](#1-level-1)
+    - [1. Level 1](#1.-level-1)
     - [Callout examples](#callout-examples)
 
 
