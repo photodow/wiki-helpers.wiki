@@ -3,7 +3,7 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-  - [Browser tab set up for an internal and external link on the website](#browser-tab-set-up-for-an-internal-and-external-link-on-the-website)
+- [Browser tab set up for an internal and external link on the website](#browser-tab-set-up-for-an-internal-and-external-link-on-the-website)
 
 
 <br />

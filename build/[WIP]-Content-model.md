@@ -3,7 +3,7 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-    - [Content field types](#content-field-types)
+- [Content field types](#content-field-types)
 
 
 <br />
