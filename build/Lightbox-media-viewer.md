@@ -22,8 +22,8 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
  - [[CTA]]
  - [[Card]]
- - [[Image with caption]]
  - [[Video]]
+ - [[Image with caption]]
 
 
 <br />

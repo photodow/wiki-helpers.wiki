@@ -10,9 +10,8 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [1. Level 1](#1-level-1)
-  - [1.1 Level 2](#11-level-2)
-- [Callout examples](#callout-examples)
+    - [1. Level 1](#1-level-1)
+    - [Callout examples](#callout-examples)
 
 
 <br />
