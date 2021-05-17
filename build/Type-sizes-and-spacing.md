@@ -3,9 +3,7 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Type paring](#type-paring)
-- [Link pairing](#link-pairing)
-        - [The source file for the above specs is <a href="https://ibm.box.com/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1" target="_blank">here</a>.](#the-source-file-for-the-above-specs-is-<a-href="https://ibmboxcom/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1"-target="_blank">here</a>)
+- [The source file for the above specs is <a href="https://ibm.box.com/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1" target="_blank">here</a>.](#the-source-file-for-the-above-specs-is-<a-href="https://ibmboxcom/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1"-target="_blank">here</a>)
 
 
 <br />

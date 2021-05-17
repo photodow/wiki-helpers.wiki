@@ -21,8 +21,8 @@ The Layout core component helps us to layout our different components with a mor
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[Content block]]
- - [[Content section]]
  - [[Content group banner]]
+ - [[Content section]]
  - [[Table of contents]]
 
 

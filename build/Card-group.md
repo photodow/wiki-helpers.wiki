@@ -22,11 +22,11 @@
 <details>
   <summary><strong>Used by</strong> (5)</summary><br />
 
- - [[Card section images]]
- - [[Content block cards]]
  - [[Card section]]
- - [[Card section simple]]
+ - [[Content block cards]]
+ - [[Card section images]]
  - [[Content group cards]]
+ - [[Card section simple]]
 
 
 <br />

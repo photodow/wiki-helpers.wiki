@@ -29,10 +29,10 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
  - [[Card group]]
  - [[Card section carousel]]
- - [[Content group]]
  - [[Content block]]
- - [[Content item]]
  - [[Content section]]
+ - [[Content group]]
+ - [[Content item]]
  - [[Feature card block large]]
  - [[Card in card]]
  - [[Link list]]
