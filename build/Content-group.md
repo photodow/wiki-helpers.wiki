@@ -23,10 +23,10 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 
  - [[ Content block segmented ]]
  - [[ Content group banner ]]
- - [[ Content group simple ]]
  - [[ Content group cards ]]
  - [[ Content group pictograms ]]
  - [[ Feature card block medium ]]
+ - [[ Content group simple ]]
 
 
 <br />

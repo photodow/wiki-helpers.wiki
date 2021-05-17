@@ -39,7 +39,7 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (11)</summary><br />
+  <summary><strong>Back links</strong> (10)</summary><br />
 
 
 **[[ Card group ]]** (1)
@@ -56,9 +56,8 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 - <a href="Card-section-carousel#:~:text=section%5D%5D%2C%20%5B%5BCarousel%5D%5D%20components%2C%20and%20%5B%5BCTA%5D%5D%20Cards%20into%20a%20single%20section%20decorator%20that%20is%20made%20up">...section, Carousel components, and CTA ***Card***s into a single section decorator that is made up...</a>
 - <a href="Card-section-carousel#:~:text=a%20single%20section%20decorator%20that%20is%20made%20up%20of%20Cards%20for%20the%20user%20to%20page">...a single section decorator that is made up of ***Card***s for the user to page</a>
 
-**[[ Card section ]]** (2)
+**[[ Card section ]]** (1)
 - <a href="Card-section#:~:text=section%20level%20component%20that%20displays%20a%20list%20of%20Cards%20with%20or%20without%20images.%20The%20left%20side%20container">...section level component that displays a list of ***Card***s with or without images. The left side container...</a>
-- <a href="Card-section#:~:text=while%20the%20right%20side%20includes%20an%20array%20of%20Card">...while the right side includes an array of ***Card***</a>
 
 **[[ Content group cards ]]** (1)
 - <a href="Content-group-cards#:~:text=It%20includes%20a%20section%20heading%20with%20any%20number%20of%20Card%20components%20listed">...It includes a section heading with any number of ***Card*** components listed</a>
