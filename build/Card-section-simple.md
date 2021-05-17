@@ -11,11 +11,9 @@ The [[Card section simple]] is a decorator of the [[Content Section]] with a spe
 <!-- toc start --><!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- [[Content section]]
-- [[Card group]]
-- [[Component name 3]]
+- [[Card section]]
 
 <br />
 </details>

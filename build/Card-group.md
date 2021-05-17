@@ -20,11 +20,9 @@
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (5)</summary><br />
+  <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card section simple ]]
  - [[ Card section images ]]
- - [[ Card section ]]
  - [[ Content block cards ]]
  - [[ Content group cards ]]
 

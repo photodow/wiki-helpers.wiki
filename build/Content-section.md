@@ -19,13 +19,11 @@ The [[Content section]] is a core component that can be used as a section level 
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (6)</summary><br />
+  <summary><strong>Used by</strong> (4)</summary><br />
 
+ - [[ Card section images ]]
  - [[ CTA section ]]
  - [[ Card section carousel ]]
- - [[ Card section simple ]]
- - [[ Card section images ]]
- - [[ Card section ]]
  - [[ Link list section ]]
 
 

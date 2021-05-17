@@ -9,15 +9,24 @@ The [[ Card section ]] is a section level component that displays a list of [[Ca
 <!-- toc start --><!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- [[Content section]]
-- [[Card group]]
+- [[Card section]]
 
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start -->
+<details>
+  <summary><strong>Used by</strong> (2)</summary><br />
+
+ - [[ Card section simple ]]
+ - [[ Card section ]]
+
+
+<br />
+</details>
+<!-- usedby end -->
 
 <!-- backlinks start --><!-- backlinks end -->
 

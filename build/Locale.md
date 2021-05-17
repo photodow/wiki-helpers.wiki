@@ -21,9 +21,9 @@ The Locale service manages calls to the Region list API <sup>[[r2](#resources)]<
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Translation ]]
  - [[ Footer ]]
  - [[ Locale modal ]]
+ - [[ Translation ]]
 
 
 <br />
