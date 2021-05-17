@@ -6,9 +6,9 @@
 - [Heading & paragraph styles](#heading-&-paragraph-styles)
 - [Images](#images)
   - [Caption](#caption)
-  - [Lists](#lists)
-  - [Tables](#tables)
-  - [Code & syntax highlighting](#code-&-syntax-highlighting)
+- [Lists](#lists)
+- [Tables](#tables)
+- [Code & syntax highlighting](#code-&-syntax-highlighting)
 
 
 <br />
