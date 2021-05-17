@@ -14,7 +14,7 @@ https://github.ibm.com/webstandards/digital-design/wiki/Design-System-Glossary
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[_Sidebar]]** (1)
+**[[ _Sidebar ]]** (1)
 - <a href="_Sidebar#:~:text=Resources">***Resources***</a>
 
 

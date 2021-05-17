@@ -20,10 +20,10 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 <details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[Card]]
- - [[Image with caption]]
- - [[Video]]
- - [[CTA]]
+ - [[ CTA ]]
+ - [[ Card ]]
+ - [[ Image with caption ]]
+ - [[ Video ]]
 
 
 <br />
@@ -35,10 +35,10 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[Card]]** (1)
+**[[ Card ]]** (1)
 - <a href="Card#:~:text=Re-evaluate%20Lightbox%20media%20viewer">...Re-evaluate ***Lightbox media viewer***</a>
 
-**[[Video]]** (1)
+**[[ Video ]]** (1)
 - <a href="Video#:~:text=meta%20data%20where%20the%20user%20clicks%20and%20will%20open%20a%20Lightbox%20media%20viewer%20with%20the%20embedded%20Kaltura%20player">...meta data where the user clicks and will open a ***Lightbox media viewer*** with the embedded Kaltura player...</a>
 
 

@@ -21,7 +21,7 @@
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Tabs extended media]]
+ - [[ Tabs extended media ]]
 
 
 <br />
@@ -33,7 +33,7 @@
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Tabs extended media]]** (1)
+**[[ Tabs extended media ]]** (1)
 - <a href="Tabs-extended-media#:~:text=extended%20media%5D%5D%20depends%20on%20the%20Tabs%20extended%20component%20and%20structures%20its%20content%20using%20the">extended media depends on the ***Tabs extended*** component and structures its content using the...</a>
 
 

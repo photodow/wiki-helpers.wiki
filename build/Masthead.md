@@ -24,7 +24,7 @@
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Translation]]** (1)
+**[[ Translation ]]** (1)
 - <a href="Translation#:~:text=used%20in%20the%20IBM.com%20library%20on%20things%20like%20the%20Masthead%20and">...used in the IBM.com library on things like the ***Masthead*** and</a>
 
 

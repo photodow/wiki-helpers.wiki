@@ -25,8 +25,8 @@ The [[Locale modal]] is a step by step interface that guides the user through se
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Locale change banner]]
- - [[Footer]]
+ - [[ Locale change banner ]]
+ - [[ Footer ]]
 
 
 <br />

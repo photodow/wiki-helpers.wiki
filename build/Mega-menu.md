@@ -20,7 +20,7 @@ The [[Mega menu]] is a component that is used in tandem with the [[Masthead L0]]
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Masthead L0]]
+ - [[ Masthead L0 ]]
 
 
 <br />

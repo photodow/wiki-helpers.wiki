@@ -21,7 +21,7 @@ The [[Pictogram item]] is a component which distinguishably includes a Carbon pi
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Content group pictograms]]
+ - [[ Content group pictograms ]]
 
 
 <br />
@@ -33,7 +33,7 @@ The [[Pictogram item]] is a component which distinguishably includes a Carbon pi
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Content group pictograms]]** (1)
+**[[ Content group pictograms ]]** (1)
 - <a href="Content-group-pictograms#:~:text=It%20includes%20%5B%5BContent%20group%5D%5D%20with%20any%20number%20of%20Pictogram%20items">...It includes Content group with any number of ***Pictogram item***s</a>
 
 

@@ -21,12 +21,12 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[Content block segmented]]
- - [[Content group banner]]
- - [[Content group cards]]
- - [[Content group pictograms]]
- - [[Content group simple]]
- - [[Feature card block medium]]
+ - [[ Content block segmented ]]
+ - [[ Content group banner ]]
+ - [[ Content group simple ]]
+ - [[ Content group cards ]]
+ - [[ Content group pictograms ]]
+ - [[ Feature card block medium ]]
 
 
 <br />
@@ -38,10 +38,10 @@ The [[Content group]] is a component that can be used inside of [[Content block]
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[Content group pictograms]]** (1)
+**[[ Content group pictograms ]]** (1)
 - <a href="Content-group-pictograms#:~:text=be%20used%20within%20a%20%5B%5BContent%20block%5D%5D.%20It%20includes%20Content%20group%20with%20any%20number%20of%20%5B%5BPictogram%20item%5D%5Ds">...be used within a Content block. It includes ***Content group*** with any number of Pictogram items</a>
 
-**[[Content group simple]]** (1)
+**[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=%5B%5BContent%20group%20simple%5D%5D%20is%20a%20decorator%20of%20the%20Content%20group%2C%20which%20includes%20an%20optional%20media%20item%20(%5B%5BImage">...Content group simple is a decorator of the ***Content group***, which includes an optional media item (Image...</a>
 
 

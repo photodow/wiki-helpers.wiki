@@ -23,7 +23,7 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Lead space search]]
+ - [[ Lead space search ]]
 
 
 <br />

@@ -20,7 +20,7 @@ The [[Card in card]] component decorates our [[Card]] component, and provides [[
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Card group]]
+ - [[ Card group ]]
 
 
 <br />

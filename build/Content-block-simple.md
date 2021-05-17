@@ -23,7 +23,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Callout media]]
+ - [[ Callout media ]]
 
 
 <br />
@@ -35,7 +35,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Callout media]]** (1)
+**[[ Callout media ]]** (1)
 - <a href="Callout-media#:~:text=%5B%5BCallout%20media%5D%5D%20decorates%20the%20%5B%5BCallout%5D%5D%20and%20Content%20block%20simple.%20It%20calls%20to%20attention%20the%20content%20within%20it">...Callout media decorates the Callout and ***Content block simple***. It calls to attention the content within it...</a>
 
 

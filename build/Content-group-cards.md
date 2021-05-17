@@ -21,7 +21,7 @@ The [[Content group cards]] is a group level component that can be used multiple
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Content block mixed groups]]
+ - [[ Content block mixed groups ]]
 
 
 <br />

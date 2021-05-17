@@ -20,7 +20,7 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Callout quote]]
+ - [[ Callout quote ]]
 
 
 <br />
@@ -32,7 +32,7 @@ This [[Quote]] is a block level component meant to share a snippet of something 
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Callout quote]]** (1)
+**[[ Callout quote ]]** (1)
 - <a href="Callout-quote#:~:text=person%20by%20decorating%20both%20the%20%5B%5BCallout%5D%5D%2C%20and%20Quote">...person by decorating both the Callout, and ***Quote***</a>
 
 

@@ -24,7 +24,7 @@ The [[Masthead L1]] component is an optional navigational pattern for IBM.com th
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Masthead]]
+ - [[ Masthead ]]
 
 
 <br />

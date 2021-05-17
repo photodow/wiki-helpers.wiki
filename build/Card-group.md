@@ -22,11 +22,11 @@
 <details>
   <summary><strong>Used by</strong> (5)</summary><br />
 
- - [[Card section images]]
- - [[Card section simple]]
- - [[Card section]]
- - [[Content block cards]]
- - [[Content group cards]]
+ - [[ Card section images ]]
+ - [[ Content block cards ]]
+ - [[ Card section ]]
+ - [[ Card section simple ]]
+ - [[ Content group cards ]]
 
 
 <br />
@@ -38,10 +38,10 @@
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[Card section simple]]** (1)
+**[[ Card section simple ]]** (1)
 - <a href="Card-section-simple#:~:text=Section%5D%5D%20with%20a%20specific%20expression%20of%20the%20Card%20group%20in%20the%20children">...Section with a specific expression of the ***Card group*** in the children</a>
 
-**[[Content block cards]]** (1)
+**[[ Content block cards ]]** (1)
 - <a href="Content-block-cards#:~:text=component%20that%20allows%20adopters%20to%20display%20the%20Card%20group%20inside%20the%20%5B%5BContent%20block%5D%5D%20children">...component that allows adopters to display the ***Card group*** inside the Content block children</a>
 
 

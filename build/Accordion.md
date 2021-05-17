@@ -20,9 +20,9 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[Content block accordion]]
- - [[Footer]]
- - [[Tabs extended]]
+ - [[ Content block accordion ]]
+ - [[ Footer ]]
+ - [[ Tabs extended ]]
 
 
 <br />
@@ -34,11 +34,11 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
   <summary><strong>Back links</strong> (3)</summary><br />
 
 
-**[[Content block accordion]]** (2)
+**[[ Content block accordion ]]** (2)
 - <a href="Content-block-accordion#:~:text=is%20made%20up%20of%20a%20%5B%5BContent%20block%5D%5D%20with%20an%20Accordion%20as%20its%20child.%20The%20%5B%5BContent%20block%5D%5D%20headline">...is made up of a Content block with an ***Accordion*** as its child. The Content block headline...</a>
 - <a href="Content-block-accordion#:~:text=the%20content%20with%20an%20overarching%20topic%2C%20and%20the%20Accordion%20allows%20for%20a%20large%20amount%20of%20content%20to%20be%20shown">...the content with an overarching topic, and the ***Accordion*** allows for a large amount of content to be shown...</a>
 
-**[[Cookies]]** (1)
+**[[ Cookies ]]** (1)
 - <a href="Cookies#:~:text=Accordion">***Accordion***</a>
 
 

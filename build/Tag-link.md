@@ -22,7 +22,7 @@
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Tag group]]
+ - [[ Tag group ]]
 
 
 <br />

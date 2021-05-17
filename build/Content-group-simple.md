@@ -23,8 +23,8 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Content block media]]
- - [[Content block mixed groups]]
+ - [[ Content block media ]]
+ - [[ Content block mixed groups ]]
 
 
 <br />
@@ -36,7 +36,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Content block media]]** (1)
+**[[ Content block media ]]** (1)
 - <a href="Content-block-media#:~:text=%5B%5BContent%20block%5D%5D%2C%20which%20includes%20a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an%20optional%20%5B%5BFeature%20card%20block">...Content block, which includes a number of ***Content group simple***, and ends with an optional Feature card block...</a>
 
 

@@ -39,7 +39,7 @@
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Filter panel]]
+ - [[ Filter panel ]]
 
 
 <br />

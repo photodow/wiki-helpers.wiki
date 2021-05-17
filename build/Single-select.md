@@ -34,7 +34,7 @@
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Filter group]]
+ - [[ Filter group ]]
 
 
 <br />
