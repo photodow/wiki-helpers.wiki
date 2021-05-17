@@ -15,7 +15,7 @@ https://github.ibm.com/webstandards/digital-design/wiki/Design-System-Glossary
 
 
 **[[ _Sidebar ]]** (1)
-- <a href="_Sidebar#:~:text=Resources">***Resources***</a>
+- <a href="_Sidebar#:~:text=%5B%5BResourceResources">Resource***Resources***</a>
 
 
 <br />

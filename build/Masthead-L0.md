@@ -41,7 +41,7 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 
 
 **[[ Mega menu ]]** (1)
-- <a href="Mega-menu#:~:text=is%20a%20component%20that%20is%20used%20in%20tandem%20with%20the%20Masthead%20L0%20to%20help%20customers%20navigate%20throughout%20the">...is a component that is used in tandem with the ***Masthead L0*** to help customers navigate throughout the...</a>
+- <a href="Mega-menu#:~:text=that%20is%20used%20in%20tandem%20with%20the%20%5B%5BMasthead%20LMasthead%20L0%5D%20to%20help%20customers%20navigate%20throughout%20the">...that is used in tandem with the Masthead L***Masthead L0***] to help customers navigate throughout the...</a>
 
 
 <br />

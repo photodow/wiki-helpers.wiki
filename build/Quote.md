@@ -29,11 +29,12 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[ Callout quote ]]** (1)
-- <a href="Callout-quote#:~:text=person%20by%20decorating%20both%20the%20%5B%5BCallout%5D%5D%2C%20and%20Quote">...person by decorating both the Callout, and ***Quote***</a>
+**[[ Callout quote ]]** (2)
+- <a href="Callout-quote#:~:text=a%20given%20person%20by%20decorating%20both%20the%20%5B%5BCallouQuote%5D%2C%20and">...a given person by decorating both the Callou***Quote***], and</a>
+- <a href="Callout-quote#:~:text=and%20%5B%5BQuotQuote%5D">and Quot***Quote***]</a>
 
 
 <br />

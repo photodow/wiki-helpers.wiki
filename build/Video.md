@@ -25,10 +25,10 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
+ - [[ Content block simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
  - [[ Content group simple ]]
- - [[ Content block simple ]]
 
 
 <br />
@@ -37,14 +37,16 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
-**[[ Content block simple ]]** (1)
-- <a href="Content-block-simple#:~:text=optional%20media%20(%5B%5BImage%20with%20caption%5D%5D%20or%20Video)%20and%20ends%20with%20a">...optional media (Image with caption or ***Video***) and ends with a</a>
+**[[ Content block simple ]]** (2)
+- <a href="Content-block-simple#:~:text=%5B%5BContent%20block%20simplVideo%5D%20is%20a%20decorator%20of%20the%20%5B%5BContent%20block%5D%5D%2C%20which">Content block simpl***Video***] is a decorator of the Content block, which...</a>
+- <a href="Content-block-simple#:~:text=optional%20media%20(%5B%5BImage%20with%20caption%5D%5D%20or%20%5B%5BVideVideo%5D)%20and%20ends%20with%20a">...optional media (Image with caption or Vide***Video***]) and ends with a</a>
 
-**[[ Content group simple ]]** (1)
-- <a href="Content-group-simple#:~:text=optional%20media%20item%20(%5B%5BImage%20with%20caption%5D%5D%20or%20Video)%20and%20%5B%5BContent%20item%5D%5Ds%20within%20the%20children">...optional media item (Image with caption or ***Video***) and Content items within the children...</a>
+**[[ Content group simple ]]** (2)
+- <a href="Content-group-simple#:~:text=%5B%5BContent%20group%20simplVideo%5D%20is%20a%20decorator%20of%20the%20%5B%5BContent%20group%5D%5D%2C%20which">Content group simpl***Video***] is a decorator of the Content group, which...</a>
+- <a href="Content-group-simple#:~:text=media%20item%20(%5B%5BImage%20with%20caption%5D%5D%20or%20%5B%5BVideVideo%5D)%20and%20%5B%5BContent%20item%5D%5Ds%20within%20the%20children">...media item (Image with caption or Vide***Video***]) and Content items within the children...</a>
 
 
 <br />

@@ -30,11 +30,14 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
-**[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=group%20simple%5D%5D%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block%20medium%20%5B%5BCTA%5D%5D">...group simple, and ends with an optional ***Feature card block medium*** CTA</a>
+**[[ Content block media ]]** (4)
+- <a href="Content-block-media#:~:text=%5B%5BContent%20block%20mediFeature%20card%20block%20medium%5D%20is%20a%20decorator%20of%20the%20%5B%5BContent">Content block medi***Feature card block medium***] is a decorator of the Content</a>
+- <a href="Content-block-media#:~:text=is%20a%20decorator%20of%20the%20%5B%5BContent%20blocFeature%20card%20block%20medium%5D%2C%20which%20includes%20a%20number%20of%20%5B%5BContent%20group">is a decorator of the Content bloc***Feature card block medium***], which includes a number of Content group...</a>
+- <a href="Content-block-media#:~:text=which%20includes%20a%20number%20of%20%5B%5BContent%20group%20simplFeature%20card%20block%20medium%5D%2C%20and%20ends%20with%20an%20optional%20%5B%5BFeature%20card%20block">...which includes a number of Content group simpl***Feature card block medium***], and ends with an optional Feature card block...</a>
+- <a href="Content-block-media#:~:text=ends%20with%20an%20optional%20%5B%5BFeature%20card%20block%20mediuFeature%20card%20block%20medium%5D%20%5B%5BCTA%5D%5D">...ends with an optional Feature card block mediu***Feature card block medium***] CTA</a>
 
 
 <br />
