@@ -22,8 +22,8 @@
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card section images ]]
  - [[ Content block cards ]]
+ - [[ Card section images ]]
  - [[ Content group cards ]]
 
 
