@@ -26,12 +26,12 @@ The [[Content block]] is a core component used to help you build more complex pa
 
  - [[ Content block accordion ]]
  - [[ CTA block ]]
- - [[ Content block mixed groups ]]
- - [[ Content block horizontal ]]
- - [[ Content block simple ]]
- - [[ Content block media ]]
- - [[ Content block segmented ]]
  - [[ Content block cards ]]
+ - [[ Content block media ]]
+ - [[ Content block horizontal ]]
+ - [[ Content block segmented ]]
+ - [[ Content block mixed groups ]]
+ - [[ Content block simple ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 

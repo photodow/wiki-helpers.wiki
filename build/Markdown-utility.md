@@ -22,10 +22,10 @@ By default, this utility will use Carbon Classes and strips out extraneous HTML 
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Footnotes ]]
- - [[ Content block ]]
- - [[ Content item horizontal ]]
- - [[ Content item ]]
  - [[ Content group ]]
+ - [[ Content block ]]
+ - [[ Content item ]]
+ - [[ Content item horizontal ]]
  - [[ Card ]]
 
 
