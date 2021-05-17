@@ -23,10 +23,10 @@
   <summary><strong>Used by</strong> (5)</summary><br />
 
  - [[Content block cards]]
- - [[Card section]]
- - [[Card section simple]]
- - [[Content group cards]]
  - [[Card section images]]
+ - [[Card section simple]]
+ - [[Card section]]
+ - [[Content group cards]]
 
 
 <br />
