@@ -33,16 +33,14 @@
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (4)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[ Content block horizontal ]]** (2)
-- <a href="Content-block-horizontal#:~:text=block%20horizontaContent%20item%20horizontal%5D%20is%20a%20decorator%20block%20component%20for%20displaying">block horizonta***Content item horizontal***] is a decorator block component for displaying...</a>
-- <a href="Content-block-horizontal#:~:text=component%20for%20displaying%20%5B%5BContent%20item%20horizontaContent%20item%20horizontal%5D%20components%20in%20the%20children%20container%20of%20the">...component for displaying Content item horizonta***Content item horizontal***] components in the children container of the...</a>
+**[[ Content block horizontal ]]** (1)
+- <a href="Content-block-horizontal#:~:text=is%20a%20decorator%20block%20component%20for%20displaying%20Content%20item%20horizontal%20components%20in%20the%20children%20container%20of%20the">...is a decorator block component for displaying ***Content item horizontal*** components in the children container of the...</a>
 
-**[[ Tabs extended media ]]** (2)
-- <a href="Tabs-extended-media#:~:text=extended%20mediContent%20item%20horizontal%5D%20depends%20on%20the%20%5B%5BTabs%20extended%5D%5D%20component%20and">extended medi***Content item horizontal***] depends on the Tabs extended component and...</a>
-- <a href="Tabs-extended-media#:~:text=its%20content%20using%20the%20%5B%5BContent%20item%20horizontaContent%20item%20horizontal%5D">...its content using the Content item horizonta***Content item horizontal***]</a>
+**[[ Tabs extended media ]]** (1)
+- <a href="Tabs-extended-media#:~:text=component%20and%20structures%20its%20content%20using%20the%20Content%20item%20horizontal">...component and structures its content using the ***Content item horizontal***</a>
 
 
 <br />

@@ -31,7 +31,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 
 **[[ Feature card block medium ]]** (1)
-- <a href="Feature-card-block-medium#:~:text=Group%5D%5D%20and%20includes%20a%20single%20%5B%5BFeature%20carFeature%20card%5D.%20The%20design%20intent%20for%20this%20component%20is%20a%20way">...Group and includes a single Feature car***Feature card***]. The design intent for this component is a way...</a>
+- <a href="Feature-card-block-medium#:~:text=the%20%5B%5BContent%20Group%5D%5D%20and%20includes%20a%20single%20Feature%20card.%20The%20design%20intent%20for%20this%20component%20is%20a%20way">...the Content Group and includes a single ***Feature card***. The design intent for this component is a way...</a>
 
 
 <br />

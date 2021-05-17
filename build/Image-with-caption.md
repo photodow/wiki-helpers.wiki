@@ -22,11 +22,11 @@ This component wraps the responsive [[Image]] component we’ve built and provid
   <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
- - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
  - [[ Lead space ]]
+ - [[ Content block segmented ]]
  - [[ Content group simple ]]
 
 
@@ -36,21 +36,14 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (9)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[ Content block simple ]]** (4)
-- <a href="Content-block-simple#:~:text=%5B%5BContent%20block%20simplImage%20with%20caption%5D%20is%20a%20decorator%20of%20the%20%5B%5BContent%20block%5D%5D%2C%20which">Content block simpl***Image with caption***] is a decorator of the Content block, which...</a>
-- <a href="Content-block-simple#:~:text=block%5D%5D%2C%20which%20includes%20a%20single%20%5B%5BContent%20iteImage%20with%20caption%5D%2C%20optional%20media%20(%5B%5BImage%20with">...block, which includes a single Content ite***Image with caption***], optional media (Image with</a>
-- <a href="Content-block-simple#:~:text=optional%20media%20(%5B%5BImage%20with%20captioImage%20with%20caption%5D%20or">optional media (Image with captio***Image with caption***] or</a>
-- <a href="Content-block-simple#:~:text=or%20%5B%5BVideImage%20with%20caption%5D)%20and%20ends%20with%20a">or Vide***Image with caption***]) and ends with a</a>
+**[[ Content block simple ]]** (1)
+- <a href="Content-block-simple#:~:text=a%20single%20%5B%5BContent%20item%5D%5D%2C%20optional%20media%20(Image%20with%20caption%20or%20%5B%5BVideo%5D%5D)%20and%20ends%20with%20a">...a single Content item, optional media (***Image with caption*** or Video) and ends with a</a>
 
-**[[ Content group simple ]]** (5)
-- <a href="Content-group-simple#:~:text=%5B%5BContent%20group%20simplImage%20with%20caption%5D%20is%20a%20decorator%20of%20the%20%5B%5BContent">Content group simpl***Image with caption***] is a decorator of the Content</a>
-- <a href="Content-group-simple#:~:text=is%20a%20decorator%20of%20the%20%5B%5BContent%20grouImage%20with%20caption%5D%2C%20which%20includes%20an%20optional%20media%20item%20(%5B%5BImage">is a decorator of the Content grou***Image with caption***], which includes an optional media item (Image...</a>
-- <a href="Content-group-simple#:~:text=an%20optional%20media%20item%20(%5B%5BImage%20with%20captioImage%20with%20caption%5D%20or">...an optional media item (Image with captio***Image with caption***] or</a>
-- <a href="Content-group-simple#:~:text=or%20%5B%5BVideImage%20with%20caption%5D)%20and%20%5B%5BContent">or Vide***Image with caption***]) and Content</a>
-- <a href="Content-group-simple#:~:text=and%20%5B%5BContent%20iteImage%20with%20caption%5Ds%20within%20the%20children">and Content ite***Image with caption***]s within the children</a>
+**[[ Content group simple ]]** (1)
+- <a href="Content-group-simple#:~:text=group%5D%5D%2C%20which%20includes%20an%20optional%20media%20item%20(Image%20with%20caption%20or%20%5B%5BVideo%5D%5D)%20and%20%5B%5BContent%20item%5D%5Ds%20within%20the">...group, which includes an optional media item (***Image with caption*** or Video) and Content items within the...</a>
 
 
 <br />

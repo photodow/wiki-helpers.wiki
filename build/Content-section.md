@@ -22,11 +22,11 @@ The [[Content section]] is a core component that can be used as a section level 
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ CTA section ]]
- - [[ Card section carousel ]]
- - [[ Card section ]]
- - [[ Card section simple ]]
  - [[ Card section images ]]
+ - [[ Card section carousel ]]
+ - [[ Card section simple ]]
  - [[ Link list section ]]
+ - [[ Card section ]]
 
 
 <br />
@@ -39,10 +39,10 @@ The [[Content section]] is a core component that can be used as a section level 
 
 
 **[[ Card section carousel ]]** (1)
-- <a href="Card-section-carousel#:~:text=section%20carousel%5D%5D%20combines%20the%20%5B%5BContent%20sectioContent%20section%5D%2C%20%5B%5BCarousel%5D%5D%20components%2C%20and%20%5B%5BCTA%5D%5D%20%5B%5BCard%5D%5Ds">...section carousel combines the Content sectio***Content section***], Carousel components, and CTA Cards...</a>
+- <a href="Card-section-carousel#:~:text=%5B%5BCard%20section%20carousel%5D%5D%20combines%20the%20Content%20section%2C%20%5B%5BCarousel%5D%5D%20components%2C%20and%20%5B%5BCTA%5D%5D%20%5B%5BCard%5D%5Ds">Card section carousel combines the ***Content section***, Carousel components, and CTA Cards...</a>
 
 **[[ Content block ]]** (1)
-- <a href="Content-block#:~:text=patterns%20by%20being%20placed%20within%20%5B%5BContent%20sectioContent%20section">...patterns by being placed within Content sectio***Content section***</a>
+- <a href="Content-block#:~:text=more%20complex%20patterns%20by%20being%20placed%20within%20Content%20section">...more complex patterns by being placed within ***Content section***</a>
 
 
 <br />

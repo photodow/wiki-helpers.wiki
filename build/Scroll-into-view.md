@@ -22,7 +22,7 @@ The scroll into view utility tracks the viewable area within the browser window 
 
 
 **[[ Scroll animations ]]** (1)
-- <a href="Scroll-animations#:~:text=%5B%5BScroll%20into%20vieScroll%20into%20view">Scroll into vie***Scroll into view***</a>
+- <a href="Scroll-animations#:~:text=Scroll%20into%20view">***Scroll into view***</a>
 
 
 <br />

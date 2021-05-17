@@ -30,12 +30,11 @@
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[ Content block card static ]]** (2)
-- <a href="Content-block-card-static#:~:text=%5B%5BContent%20block%20card%20statiContent%20block%20cards%5D%20is%20an%20experimental%20component%20extending">Content block card stati***Content block cards***] is an experimental component extending...</a>
-- <a href="Content-block-card-static#:~:text=component%20extending%20%5B%5BContent%20block%20cardContent%20block%20cards%5D%20and%20adding%20to">...component extending Content block card***Content block cards***] and adding to</a>
+**[[ Content block card static ]]** (1)
+- <a href="Content-block-card-static#:~:text=static%5D%5D%20is%20an%20experimental%20component%20extending%20Content%20block%20cards%20and%20adding%20to">...static is an experimental component extending ***Content block cards*** and adding to</a>
 
 
 <br />
