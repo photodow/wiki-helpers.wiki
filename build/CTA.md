@@ -31,12 +31,12 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Card section carousel ]]
  - [[ Content block ]]
  - [[ Content group ]]
- - [[ Content item ]]
  - [[ Content section ]]
  - [[ Feature card block large ]]
+ - [[ Content item ]]
  - [[ Card in card ]]
- - [[ Masthead L0 ]]
  - [[ Link list ]]
+ - [[ Masthead L0 ]]
  - [[ Quote ]]
 
 

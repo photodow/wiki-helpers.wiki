@@ -100,7 +100,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
   <summary><strong>Publishing guidelines</strong> (4)</summary>
 
 - [[ 2020 website content publishing process ]]
-- [[ Carbon for IBM ]]
+- [[ Carbon for IBM.com Production guidelines ]]
 - [[ Markdown cheatsheet ]]
 - [[ Publishing tips and tricks ]]
 

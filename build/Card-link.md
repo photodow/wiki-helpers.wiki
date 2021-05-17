@@ -20,8 +20,8 @@
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Locale modal ]]
  - [[ CTA ]]
+ - [[ Locale modal ]]
 
 
 <br />
