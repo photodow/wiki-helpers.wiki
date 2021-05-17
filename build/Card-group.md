@@ -25,8 +25,8 @@
  - [[Card section images]]
  - [[Card section simple]]
  - [[Card section]]
- - [[Content group cards]]
  - [[Content block cards]]
+ - [[Content group cards]]
 
 
 <br />
