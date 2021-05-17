@@ -20,12 +20,12 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[CTA block]]
  - [[Content block]]
  - [[Content group banner]]
  - [[Lead space block]]
  - [[Content item horizontal]]
  - [[Link list section]]
+ - [[CTA block]]
 
 
 <br />

@@ -28,16 +28,16 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
   <summary><strong>Used by</strong> (11)</summary><br />
 
  - [[Card group]]
- - [[Card section carousel]]
  - [[Content block]]
- - [[Content section]]
  - [[Content group]]
  - [[Content item]]
  - [[Feature card block large]]
+ - [[Content section]]
  - [[Card in card]]
  - [[Link list]]
  - [[Masthead L0]]
  - [[Quote]]
+ - [[Card section carousel]]
 
 
 <br />
