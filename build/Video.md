@@ -26,9 +26,9 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Content item ]]
- - [[ Lead space block ]]
  - [[ Content group simple ]]
+ - [[ Lead space block ]]
+ - [[ Content item ]]
 
 
 <br />

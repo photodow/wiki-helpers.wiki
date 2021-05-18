@@ -10,7 +10,7 @@ Some of the work-in-progress draft guidelines will be published here for early a
 ##### 📘 Publishing guidelines
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
-##### Functional specs
+## Functional specs
 <!-- categories start open="true" group="Design only, Feature flag, Layout component, Service, UI component, Under construction, Utility" -->
 <details open="true">
   <summary><strong>Design only</strong> (9)</summary>

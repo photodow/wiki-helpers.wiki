@@ -33,11 +33,11 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content group ]]
  - [[ Content section ]]
  - [[ Feature card block large ]]
- - [[ Content item ]]
  - [[ Card in card ]]
  - [[ Link list ]]
- - [[ Masthead L0 ]]
+ - [[ Content item ]]
  - [[ Quote ]]
+ - [[ Masthead L0 ]]
 
 
 <br />
