@@ -7,9 +7,8 @@ We currently have two sections here:
 ## 📑 Design guideline drafts
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
-<!-- categories start open="false" group="Design guideline drafts" -->
-<details>
-  <summary><strong>Design guideline drafts</strong> (7)</summary>
+<!-- categories start title="Pages" type="titleContent" open="false" group="Design guideline drafts" -->
+##### Design guideline drafts  (7)
 
 - [[ 2x Grid formula ]]
 - [[ Character count standards ]]
@@ -21,15 +20,13 @@ Some of the work-in-progress draft guidelines will be published here for early a
 
 
 
-</details>
 <!-- categories end -->
 
 ## 📘 Publishing guidelines
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
-<!-- categories start open="false" group="Publishing guidelines" -->
-<details>
-  <summary><strong>Publishing guidelines</strong> (5)</summary>
+<!-- categories start title="Pages" type="titleContent" open="false" group="Publishing guidelines" -->
+##### Publishing guidelines  (5)
 
 - [[ 2020 website content publishing process ]]
 - [[ Carbon for IBM.com Production guidelines ]]
@@ -39,20 +36,17 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details>
 <!-- categories end -->
 
 ## Design office hours
 
-<!-- categories start open="false" group="Design office hours" -->
-<details>
-  <summary><strong>Design office hours</strong> (1)</summary>
+<!-- categories start title="Pages" type="titleContent" open="false" group="Design office hours" -->
+##### Design office hours  (1)
 
 - [[ Design Office Hours ]]
 
 
 
-</details>
 <!-- categories end -->
 
 ## Functional specs

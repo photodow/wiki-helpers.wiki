@@ -24,11 +24,11 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ CTA block ]]
- - [[ Content block segmented ]]
- - [[ Content block simple ]]
- - [[ Content item ]]
  - [[ Content group simple ]]
+ - [[ Content item ]]
+ - [[ Content block segmented ]]
  - [[ Lead space block ]]
+ - [[ Content block simple ]]
 
 
 <br />
