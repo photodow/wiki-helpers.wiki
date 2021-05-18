@@ -23,8 +23,8 @@
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Content block cards ]]
- - [[ Card section ]]
  - [[ Content group cards ]]
+ - [[ Card section ]]
 
 
 <br />

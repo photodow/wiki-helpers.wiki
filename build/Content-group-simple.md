@@ -23,8 +23,8 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Content block media ]]
  - [[ Content block mixed groups ]]
+ - [[ Content block media ]]
 
 
 <br />
