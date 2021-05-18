@@ -22,8 +22,8 @@ The [[Content section]] is a core component that can be used as a section level 
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ CTA section ]]
- - [[ Card section carousel ]]
  - [[ Card section images ]]
+ - [[ Card section carousel ]]
  - [[ Link list section ]]
 
 
