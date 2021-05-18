@@ -27,8 +27,8 @@ The [[Content item]] component is a commonly used structure and style of content
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Pictogram item ]]
  - [[ Content group simple ]]
+ - [[ Pictogram item ]]
 
 
 <br />

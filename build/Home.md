@@ -11,33 +11,8 @@ Some of the work-in-progress draft guidelines will be published here for early a
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
 ## Functional specs
-<!-- categories start open="true" group="Design only, Feature flag, Layout component, Service, UI component, Under construction, Utility" -->
-<details open="true">
-  <summary><strong>Design only</strong> (9)</summary>
-
-- [[ Accordion ]]
-- [[ Audio player ]]
-- [[ Cookies ]]
-- [[ FPO images ]]
-- [[ Footnotes ]]
-- [[ Horizontal rules ]]
-- [[ Landscape notification ]]
-- [[ Locale change banner ]]
-- [[ Site feedback ]]
-
-
-
-</details><details open="true">
-  <summary><strong>Feature flag</strong> (4)</summary>
-
-- [[ Callout data ]]
-- [[ Content block accordion ]]
-- [[ Content block card static ]]
-- [[ Content block headlines ]]
-
-
-
-</details><details open="true">
+<!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
+<details>
   <summary><strong>Layout component</strong> (34)</summary>
 
 - [[ CTA block ]]
@@ -77,7 +52,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>Service</strong> (2)</summary>
 
 - [[ Locale ]]
@@ -85,7 +60,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details open="true">
+</details><details>
   <summary><strong>UI component</strong> (27)</summary>
 
 - [[ Back to top ]]
@@ -118,23 +93,53 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details open="true">
-  <summary><strong>Under construction</strong> (4)</summary>
-
-- [[ Filter group ]]
-- [[ Filter panel ]]
-- [[ Lead space search ]]
-- [[ Single select ]]
-
-
-
-</details><details open="true">
+</details><details>
   <summary><strong>Utility</strong> (4)</summary>
 
 - [[ Markdown utility ]]
 - [[ Same height utility ]]
 - [[ Scroll animations ]]
 - [[ Scroll into view ]]
+
+
+
+</details>
+<!-- categories end -->
+
+## Additional components
+<!-- categories start open="false" group="Design only, Feature flag, Under construction" -->
+<details>
+  <summary><strong>Design only</strong> (9)</summary>
+
+- [[ Accordion ]]
+- [[ Audio player ]]
+- [[ Cookies ]]
+- [[ FPO images ]]
+- [[ Footnotes ]]
+- [[ Horizontal rules ]]
+- [[ Landscape notification ]]
+- [[ Locale change banner ]]
+- [[ Site feedback ]]
+
+
+
+</details><details>
+  <summary><strong>Feature flag</strong> (4)</summary>
+
+- [[ Callout data ]]
+- [[ Content block accordion ]]
+- [[ Content block card static ]]
+- [[ Content block headlines ]]
+
+
+
+</details><details>
+  <summary><strong>Under construction</strong> (4)</summary>
+
+- [[ Filter group ]]
+- [[ Filter panel ]]
+- [[ Lead space search ]]
+- [[ Single select ]]
 
 
 
