@@ -4,11 +4,56 @@ This is a companion space for the official Carbon for IBM.com website.
 
 We currently have two sections here:
 
-##### 📑 Design guideline drafts
+## 📑 Design guideline drafts
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
-##### 📘 Publishing guidelines
+<!-- categories start open="false" group="Design guideline drafts" -->
+<details>
+  <summary><strong>Design guideline drafts</strong> (7)</summary>
+
+- [[ 2x Grid formula ]]
+- [[ Character count standards ]]
+- [[ Expressive Theme: research ]]
+- [[ General best practices ]]
+- [[ Glossary ]]
+- [[ Type sizes and spacing ]]
+- [[ [WIP] Content model ]]
+
+
+
+</details>
+<!-- categories end -->
+
+## 📘 Publishing guidelines
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
+
+<!-- categories start open="false" group="Publishing guidelines" -->
+<details>
+  <summary><strong>Publishing guidelines</strong> (5)</summary>
+
+- [[ 2020 website content publishing process ]]
+- [[ Carbon for IBM.com Production guidelines ]]
+- [[ Markdown cheatsheet ]]
+- [[ Publishing tips and tricks ]]
+- [[ fs template ]]
+
+
+
+</details>
+<!-- categories end -->
+
+## Design office hours
+
+<!-- categories start open="false" group="Design office hours" -->
+<details>
+  <summary><strong>Design office hours</strong> (1)</summary>
+
+- [[ Design Office Hours ]]
+
+
+
+</details>
+<!-- categories end -->
 
 ## Functional specs
 <!-- categories start open="true" group="Layout component, Service, UI component, Utility" -->

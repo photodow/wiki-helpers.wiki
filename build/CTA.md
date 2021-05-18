@@ -27,17 +27,17 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 <details>
   <summary><strong>Used by</strong> (11)</summary><br />
 
- - [[ Card group ]]
  - [[ Card section carousel ]]
- - [[ Content block ]]
+ - [[ Card group ]]
+ - [[ Content group ]]
  - [[ Content item ]]
  - [[ Content section ]]
- - [[ Feature card block large ]]
- - [[ Content group ]]
  - [[ Card in card ]]
  - [[ Link list ]]
  - [[ Masthead L0 ]]
  - [[ Quote ]]
+ - [[ Feature card block large ]]
+ - [[ Content block ]]
 
 
 <br />
