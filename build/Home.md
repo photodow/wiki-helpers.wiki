@@ -7,8 +7,8 @@ We currently have two sections here:
 ## 📑 Design guideline drafts
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
-<!-- categories start title="Pages" type="titleContent" open="false" group="Design guideline drafts" -->
-##### Design guideline drafts  (7)
+<!-- categories start title="Index" type="titleContent" open="false" group="Design guideline drafts" -->
+##### Index  (7)
 
 - [[ 2x Grid formula ]]
 - [[ Character count standards ]]
@@ -25,8 +25,8 @@ Some of the work-in-progress draft guidelines will be published here for early a
 ## 📘 Publishing guidelines
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
-<!-- categories start title="Pages" type="titleContent" open="false" group="Publishing guidelines" -->
-##### Publishing guidelines  (5)
+<!-- categories start title="Index" type="titleContent" open="false" group="Publishing guidelines" -->
+##### Index  (5)
 
 - [[ 2020 website content publishing process ]]
 - [[ Carbon for IBM.com Production guidelines ]]
@@ -40,8 +40,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Design office hours
 
-<!-- categories start title="Pages" type="titleContent" open="false" group="Design office hours" -->
-##### Design office hours  (1)
+<!-- categories start title="Index" type="titleContent" open="false" group="Design office hours" -->
+##### Index  (1)
 
 - [[ Design Office Hours ]]
 
@@ -50,9 +50,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 <!-- categories end -->
 
 ## Functional specs
-<!-- categories start open="true" group="Layout component, Service, UI component, Utility" -->
-<details open="true">
-  <summary><strong>Layout component</strong> (34)</summary>
+<!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
+##### Layout component  (34)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -90,17 +89,13 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Tabs extended media ]]
 
 
-
-</details><details open="true">
-  <summary><strong>Service</strong> (2)</summary>
+##### Service  (2)
 
 - [[ Locale ]]
 - [[ Translation ]]
 
 
-
-</details><details open="true">
-  <summary><strong>UI component</strong> (27)</summary>
+##### UI component  (27)
 
 - [[ Back to top ]]
 - [[ Button group ]]
@@ -131,9 +126,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Video ]]
 
 
-
-</details><details open="true">
-  <summary><strong>Utility</strong> (4)</summary>
+##### Utility  (4)
 
 - [[ Markdown utility ]]
 - [[ Same height utility ]]
@@ -142,13 +135,11 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details>
 <!-- categories end -->
 
 ## Additional components
-<!-- categories start open="true" group="Design only, Feature flag, Under construction" -->
-<details open="true">
-  <summary><strong>Design only</strong> (9)</summary>
+<!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction" -->
+##### Design only  (9)
 
 - [[ Accordion ]]
 - [[ Audio player ]]
@@ -161,9 +152,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Site feedback ]]
 
 
-
-</details><details open="true">
-  <summary><strong>Feature flag</strong> (4)</summary>
+##### Feature flag  (4)
 
 - [[ Callout data ]]
 - [[ Content block accordion ]]
@@ -171,9 +160,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Content block headlines ]]
 
 
-
-</details><details open="true">
-  <summary><strong>Under construction</strong> (4)</summary>
+##### Under construction  (4)
 
 - [[ Filter group ]]
 - [[ Filter panel ]]
@@ -182,5 +169,4 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details>
 <!-- categories end -->
