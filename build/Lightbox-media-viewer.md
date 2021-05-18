@@ -20,9 +20,9 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 <details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ CTA ]]
  - [[ Card ]]
  - [[ Image with caption ]]
+ - [[ CTA ]]
  - [[ Video ]]
 
 

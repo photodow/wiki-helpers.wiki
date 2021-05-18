@@ -88,12 +88,13 @@
 
 
 </details><details>
-  <summary><strong>Publishing guidelines</strong> (4)</summary>
+  <summary><strong>Publishing guidelines</strong> (5)</summary>
 
 - [[ 2020 website content publishing process ]]
 - [[ Carbon for IBM.com Production guidelines ]]
 - [[ Markdown cheatsheet ]]
 - [[ Publishing tips and tricks ]]
+- [[ fs template ]]
 
 
 
