@@ -20,8 +20,8 @@ The [[Button group]] is a component that is utilized within IBM.com for grouping
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Lead space ]]
  - [[ CTA ]]
+ - [[ Lead space ]]
 
 
 <br />

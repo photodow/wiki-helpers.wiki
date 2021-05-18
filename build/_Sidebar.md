@@ -1,6 +1,30 @@
 — [[Home]]  
 — [[Resources]]
 
+##### Website guidelines
+<!-- categories start open="false" group="Design guidelines drafts, Design office hours, Publishing guidelines" -->
+<details>
+  <summary><strong>Design office hours</strong> (1)</summary>
+
+- [[ Design Office Hours ]]
+
+
+
+</details><details>
+  <summary><strong>Publishing guidelines</strong> (5)</summary>
+
+- [[ 2020 website content publishing process ]]
+- [[ Carbon for IBM.com Production guidelines ]]
+- [[ Markdown cheatsheet ]]
+- [[ Publishing tips and tricks ]]
+- [[ fs template ]]
+
+
+
+</details>
+<!-- categories end -->
+
+##### Functional specs
 <!-- categories start open="false" group="Design only, Feature flag, Layout component, Service, UI component, Under construction, Utility" -->
 <details>
   <summary><strong>Design only</strong> (9)</summary>
@@ -125,29 +149,6 @@
 - [[ Same height utility ]]
 - [[ Scroll animations ]]
 - [[ Scroll into view ]]
-
-
-
-</details>
-<!-- categories end -->
-
-
-<!-- categories start open="false" group="Design guidlines drafts, Design office hours, Publishing guidelines" -->
-<details>
-  <summary><strong>Design office hours</strong> (1)</summary>
-
-- [[ Design Office Hours ]]
-
-
-
-</details><details>
-  <summary><strong>Publishing guidelines</strong> (5)</summary>
-
-- [[ 2020 website content publishing process ]]
-- [[ Carbon for IBM.com Production guidelines ]]
-- [[ Markdown cheatsheet ]]
-- [[ Publishing tips and tricks ]]
-- [[ fs template ]]
 
 
 
