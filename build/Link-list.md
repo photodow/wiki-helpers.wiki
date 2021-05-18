@@ -22,8 +22,8 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 
  - [[ CTA block ]]
  - [[ Content block ]]
- - [[ Content group banner ]]
  - [[ Content item horizontal ]]
+ - [[ Content group banner ]]
  - [[ Link list section ]]
  - [[ Lead space block ]]
 

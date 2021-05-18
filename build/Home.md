@@ -11,8 +11,8 @@ Some of the work-in-progress draft guidelines will be published here for early a
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
 ## Functional specs
-<!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
-<details>
+<!-- categories start open="true" group="Layout component, Service, UI component, Utility" -->
+<details open="true">
   <summary><strong>Layout component</strong> (34)</summary>
 
 - [[ CTA block ]]
@@ -52,7 +52,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details>
+</details><details open="true">
   <summary><strong>Service</strong> (2)</summary>
 
 - [[ Locale ]]
@@ -60,7 +60,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details>
+</details><details open="true">
   <summary><strong>UI component</strong> (27)</summary>
 
 - [[ Back to top ]]
@@ -93,7 +93,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details>
+</details><details open="true">
   <summary><strong>Utility</strong> (4)</summary>
 
 - [[ Markdown utility ]]
@@ -107,8 +107,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 <!-- categories end -->
 
 ## Additional components
-<!-- categories start open="false" group="Design only, Feature flag, Under construction" -->
-<details>
+<!-- categories start open="true" group="Design only, Feature flag, Under construction" -->
+<details open="true">
   <summary><strong>Design only</strong> (9)</summary>
 
 - [[ Accordion ]]
@@ -123,7 +123,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details>
+</details><details open="true">
   <summary><strong>Feature flag</strong> (4)</summary>
 
 - [[ Callout data ]]
@@ -133,7 +133,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 
 
-</details><details>
+</details><details open="true">
   <summary><strong>Under construction</strong> (4)</summary>
 
 - [[ Filter group ]]
