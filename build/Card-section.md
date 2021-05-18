@@ -20,8 +20,8 @@ The [[ Card section ]] is a section level component that displays a list of [[Ca
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Card section simple ]]
  - [[ Card section ]]
+ - [[ Card section simple ]]
 
 
 <br />

@@ -21,8 +21,8 @@ The [[Tag group]] is a component that is utilized within IBM.com for grouping tw
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Card ]]
  - [[ Lead space ]]
+ - [[ Card ]]
 
 
 <br />

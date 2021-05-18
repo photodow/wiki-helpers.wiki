@@ -21,12 +21,12 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[ Content block segmented ]]
  - [[ Content group banner ]]
- - [[ Content group cards ]]
+ - [[ Content block segmented ]]
  - [[ Content group pictograms ]]
  - [[ Content group simple ]]
  - [[ Feature card block medium ]]
+ - [[ Content group cards ]]
 
 
 <br />
