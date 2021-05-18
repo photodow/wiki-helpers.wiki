@@ -22,9 +22,9 @@
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
+ - [[ Card section ]]
  - [[ Content block cards ]]
  - [[ Content group cards ]]
- - [[ Card section ]]
 
 
 <br />
