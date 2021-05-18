@@ -6,7 +6,7 @@ The [[Content block]] is a core component used to help you build more complex pa
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->5<!-- dependencyCount end -->)</summary><br />
@@ -20,8 +20,8 @@ The [[Content block]] is a core component used to help you build more complex pa
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (10)</summary><br />
 
  - [[ Content block accordion ]]
@@ -29,9 +29,9 @@ The [[Content block]] is a core component used to help you build more complex pa
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
  - [[ Content block media ]]
- - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content block mixed groups ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 
@@ -40,8 +40,8 @@ The [[Content block]] is a core component used to help you build more complex pa
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (11)</summary><br />
 
 

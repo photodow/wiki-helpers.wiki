@@ -6,7 +6,7 @@ The [[Callout]] component is a core component meant to offset and call attention
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -16,8 +16,8 @@ The [[Callout]] component is a core component meant to offset and call attention
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Callout data ]]
@@ -29,8 +29,8 @@ The [[Callout]] component is a core component meant to offset and call attention
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (3)</summary><br />
 
 

@@ -6,7 +6,7 @@ The [[Content group cards]] is a group level component that can be used multiple
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,8 +17,8 @@ The [[Content group cards]] is a group level component that can be used multiple
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Content block mixed groups ]]
@@ -28,7 +28,7 @@ The [[Content group cards]] is a group level component that can be used multiple
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

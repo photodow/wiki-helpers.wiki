@@ -6,7 +6,7 @@
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,8 +17,8 @@
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Tabs extended media ]]
@@ -28,8 +28,8 @@
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

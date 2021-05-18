@@ -6,7 +6,7 @@
 
 <hr width="40%" />
 
-<!-- toc start -->
+<!-- toc start open="true" -->
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
@@ -33,9 +33,9 @@
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

@@ -6,16 +6,18 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
+
+- [[Card]]
 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Feature card block medium ]]
@@ -25,8 +27,8 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

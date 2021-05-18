@@ -6,7 +6,7 @@ The [[Content section]] is a core component that can be used as a section level 
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,22 +17,22 @@ The [[Content section]] is a core component that can be used as a section level 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ CTA section ]]
  - [[ Card section carousel ]]
- - [[ Card section images ]]
+ - [[ Card section ]]
  - [[ Link list section ]]
+ - [[ CTA section ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

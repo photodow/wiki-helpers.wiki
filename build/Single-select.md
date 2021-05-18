@@ -6,7 +6,7 @@
 
 <hr width="40%" />
 
-<!-- toc start -->
+<!-- toc start open="true" -->
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
@@ -24,14 +24,14 @@
 </details>
 <!-- toc end -->
 
-<details open="true">
+<details open="false">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Filter group ]]
@@ -41,7 +41,7 @@
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

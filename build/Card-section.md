@@ -2,25 +2,26 @@
 `Layout component`
 <!-- category end -->
 
-The [[ Card section ]] is a section level component that displays a list of [[Card]]s with or without images. The left side container includes a section heading, while the right side includes an array of [[ Card ]]s
+The [[Card section]] is a section level component that displays a list of [[Card]]s with or without images. The left side container includes a section heading, while the right side includes an array of [[Card]]s
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
 
-- [[Card section]]
+- [[Content section]]
+- [[Card group]]
 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Card section ]]
+ - [[ Card section images ]]
  - [[ Card section simple ]]
 
 
@@ -28,7 +29,7 @@ The [[ Card section ]] is a section level component that displays a list of [[Ca
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

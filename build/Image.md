@@ -6,7 +6,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,8 +17,8 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Logo grid ]]
@@ -30,8 +30,8 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (3)</summary><br />
 
 

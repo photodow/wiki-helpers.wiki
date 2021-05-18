@@ -6,7 +6,7 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,15 +17,15 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Content block segmented ]]
- - [[ Content group cards ]]
  - [[ Content group banner ]]
- - [[ Content group simple ]]
+ - [[ Content group cards ]]
  - [[ Content group pictograms ]]
+ - [[ Content group simple ]]
  - [[ Feature card block medium ]]
 
 
@@ -33,8 +33,8 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
-<details>
+<!-- backlinks start open="true" -->
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

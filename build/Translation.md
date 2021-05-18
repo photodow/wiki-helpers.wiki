@@ -6,7 +6,7 @@ The translation service fetches and stores data in an efficient way, mutates it 
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
@@ -18,8 +18,8 @@ The translation service fetches and stores data in an efficient way, mutates it 
 <br />
 </details>
 
-<!-- usedby start -->
-<details>
+<!-- usedby start open="true" -->
+<details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Footer ]]
@@ -31,7 +31,7 @@ The translation service fetches and stores data in an efficient way, mutates it 
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">
