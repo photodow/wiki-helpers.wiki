@@ -34,7 +34,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 
 
 **[[ Card section carousel ]]** (1)
-- <a href="Card-section-carousel#:~:text=carousel%5D%5D%20combines%20the%20%5B%5BContent%20section%5D%5D%2C%20Carousel%20components%2C%20and%20%5B%5BCTA%5D%5D%20%5B%5BCard%5D%5Ds%20into%20a%20single">...carousel combines the Content section, ***Carousel*** components, and CTA Cards into a single...</a>
+- <a href="Card-section-carousel#:~:text=carousel%20combines%20the%20Content%20section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single">...carousel combines the Content section, ***Carousel*** components, and CTA Cards into a single...</a>
 
 
 <br />

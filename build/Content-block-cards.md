@@ -34,7 +34,7 @@
 
 
 **[[ Content block card static ]]** (1)
-- <a href="Content-block-card-static#:~:text=static%5D%5D%20is%20an%20experimental%20component%20extending%20Content%20block%20cards%20and%20adding%20to">...static is an experimental component extending ***Content block cards*** and adding to</a>
+- <a href="Content-block-card-static#:~:text=static%20is%20an%20experimental%20component%20extending%20Content%20block%20cards%20and%20adding%20to">...static is an experimental component extending ***Content block cards*** and adding to</a>
 
 
 <br />

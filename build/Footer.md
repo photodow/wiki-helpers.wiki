@@ -30,7 +30,7 @@ The [[Footer]] is a component that appears at the bottom of every page.
 
 
 **[[ Translation ]]** (1)
-- <a href="Translation#:~:text=library%20on%20things%20like%20the%20%5B%5BMasthead%5D%5D%20and%20Footer">...library on things like the Masthead and ***Footer***</a>
+- <a href="Translation#:~:text=library%20on%20things%20like%20the%20Masthead%20and%20Footer">...library on things like the Masthead and ***Footer***</a>
 
 
 <br />

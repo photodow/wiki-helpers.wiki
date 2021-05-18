@@ -26,9 +26,9 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Content group simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
+ - [[ Content group simple ]]
 
 
 <br />
@@ -41,10 +41,10 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 
 **[[ Content block simple ]]** (1)
-- <a href="Content-block-simple#:~:text=optional%20media%20(%5B%5BImage%20with%20caption%5D%5D%20or%20Video)%20and%20ends%20with%20a">...optional media (Image with caption or ***Video***) and ends with a</a>
+- <a href="Content-block-simple#:~:text=optional%20media%20(Image%20with%20caption%20or%20Video)%20and%20ends%20with%20a">...optional media (Image with caption or ***Video***) and ends with a</a>
 
 **[[ Content group simple ]]** (1)
-- <a href="Content-group-simple#:~:text=optional%20media%20item%20(%5B%5BImage%20with%20caption%5D%5D%20or%20Video)%20and%20%5B%5BContent%20item%5D%5Ds%20within%20the%20children">...optional media item (Image with caption or ***Video***) and Content items within the children...</a>
+- <a href="Content-group-simple#:~:text=optional%20media%20item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the%20children">...optional media item (Image with caption or ***Video***) and Content items within the children...</a>
 
 
 <br />

@@ -24,10 +24,10 @@ This component wraps the responsive [[Image]] component we’ve built and provid
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Content group simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
  - [[ Lead space ]]
+ - [[ Content group simple ]]
 
 
 <br />
@@ -40,10 +40,10 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 
 
 **[[ Content block simple ]]** (1)
-- <a href="Content-block-simple#:~:text=a%20single%20%5B%5BContent%20item%5D%5D%2C%20optional%20media%20(Image%20with%20caption%20or%20%5B%5BVideo%5D%5D)%20and%20ends%20with%20a">...a single Content item, optional media (***Image with caption*** or Video) and ends with a</a>
+- <a href="Content-block-simple#:~:text=a%20single%20Content%20item%2C%20optional%20media%20(Image%20with%20caption%20or%20Video)%20and%20ends%20with%20a">...a single Content item, optional media (***Image with caption*** or Video) and ends with a</a>
 
 **[[ Content group simple ]]** (1)
-- <a href="Content-group-simple#:~:text=group%5D%5D%2C%20which%20includes%20an%20optional%20media%20item%20(Image%20with%20caption%20or%20%5B%5BVideo%5D%5D)%20and%20%5B%5BContent%20item%5D%5Ds%20within%20the">...group, which includes an optional media item (***Image with caption*** or Video) and Content items within the...</a>
+- <a href="Content-group-simple#:~:text=group%2C%20which%20includes%20an%20optional%20media%20item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the">...group, which includes an optional media item (***Image with caption*** or Video) and Content items within the...</a>
 
 
 <br />

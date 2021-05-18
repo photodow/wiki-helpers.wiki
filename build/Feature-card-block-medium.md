@@ -34,7 +34,7 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 
 
 **[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=group%20simple%5D%5D%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block%20medium%20%5B%5BCTA%5D%5D">...group simple, and ends with an optional ***Feature card block medium*** CTA</a>
+- <a href="Content-block-media#:~:text=group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block%20medium%20CTA">...group simple, and ends with an optional ***Feature card block medium*** CTA</a>
 
 
 <br />

@@ -20,8 +20,8 @@ The [[Callout]] component is a core component meant to offset and call attention
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Callout data ]]
  - [[ Callout media ]]
+ - [[ Callout data ]]
  - [[ Callout quote ]]
 
 
@@ -35,13 +35,13 @@ The [[Callout]] component is a core component meant to offset and call attention
 
 
 **[[ Callout data ]]** (1)
-- <a href="Callout-data#:~:text=data%5D%5D%20depends%20on%20the%20Callout%20component%20to%20emphasize%20a%20data%20point%20in%20a%20big">data depends on the ***Callout*** component to emphasize a data point in a big...</a>
+- <a href="Callout-data#:~:text=data%20depends%20on%20the%20Callout%20component%20to%20emphasize%20a%20data%20point%20in%20a%20big">data depends on the ***Callout*** component to emphasize a data point in a big...</a>
 
 **[[ Callout media ]]** (1)
-- <a href="Callout-media#:~:text=%5B%5BCallout%20media%5D%5D%20decorates%20the%20Callout%20and%20%5B%5BContent%20block%20simple%5D%5D.%20It%20calls%20to">Callout media decorates the ***Callout*** and Content block simple. It calls to...</a>
+- <a href="Callout-media#:~:text=Callout%20media%20decorates%20the%20Callout%20and%20Content%20block%20simple.%20It%20calls%20to">Callout media decorates the ***Callout*** and Content block simple. It calls to...</a>
 
 **[[ Callout quote ]]** (1)
-- <a href="Callout-quote#:~:text=quote%20from%20a%20given%20person%20by%20decorating%20both%20the%20Callout%2C%20and%20%5B%5BQuote%5D%5D">...quote from a given person by decorating both the ***Callout***, and Quote</a>
+- <a href="Callout-quote#:~:text=quote%20from%20a%20given%20person%20by%20decorating%20both%20the%20Callout%2C%20and%20Quote">...quote from a given person by decorating both the ***Callout***, and Quote</a>
 
 
 <br />

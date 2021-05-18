@@ -24,8 +24,8 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ CTA section ]]
  - [[ Content block headlines ]]
+ - [[ CTA section ]]
 
 
 <br />
@@ -38,7 +38,7 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 
 
 **[[ CTA section ]]** (1)
-- <a href="CTA-section#:~:text=%5B%5BCTA%20Section%5D%5D%20which%20depends%20on%20the%20CTA%20block%20is%20typically%20used%20at%20the%20end%20of%20the%20page%20to%20help">CTA Section which depends on the ***CTA block*** is typically used at the end of the page to help...</a>
+- <a href="CTA-section#:~:text=CTA%20Section%20which%20depends%20on%20the%20CTA%20block%20is%20typically%20used%20at%20the%20end%20of%20the%20page%20to%20help">CTA Section which depends on the ***CTA block*** is typically used at the end of the page to help...</a>
 
 **[[ Content block headlines ]]** (1)
 - <a href="Content-block-headlines#:~:text=See%20CTA%20block">...See ***CTA block***</a>
