@@ -21,8 +21,8 @@ The [[Expressive modal]] is more or less a theming of Carbon’s modal <sup>[[r2
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Footnotes ]]
- - [[ Lightbox media viewer ]]
  - [[ Locale modal ]]
+ - [[ Lightbox media viewer ]]
 
 
 <br />
