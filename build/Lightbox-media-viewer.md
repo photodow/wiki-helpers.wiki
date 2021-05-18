@@ -17,13 +17,13 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ Card ]]
  - [[ CTA ]]
- - [[ Video ]]
+ - [[ Card ]]
  - [[ Image with caption ]]
+ - [[ Video ]]
 
 
 <br />
@@ -31,7 +31,7 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

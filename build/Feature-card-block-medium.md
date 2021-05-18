@@ -18,7 +18,7 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ CTA ]]
@@ -29,7 +29,7 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

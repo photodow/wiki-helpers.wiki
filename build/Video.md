@@ -20,15 +20,15 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content group simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
- - [[ Content group simple ]]
 
 
 <br />
@@ -36,7 +36,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

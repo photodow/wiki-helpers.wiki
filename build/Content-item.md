@@ -20,11 +20,11 @@ The [[Content item]] component is a commonly used structure and style of content
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[ CTA block ]]
  - [[ Content block card static ]]
+ - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
@@ -36,7 +36,7 @@ The [[Content item]] component is a commonly used structure and style of content
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (4)</summary><br />
 
 

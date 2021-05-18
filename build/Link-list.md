@@ -17,15 +17,15 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ CTA block ]]
- - [[ Content block ]]
  - [[ Content group banner ]]
- - [[ Content item horizontal ]]
+ - [[ Content block ]]
  - [[ Lead space block ]]
  - [[ Link list section ]]
+ - [[ Content item horizontal ]]
 
 
 <br />
@@ -33,7 +33,7 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

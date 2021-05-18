@@ -18,7 +18,7 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Content block mixed groups ]]

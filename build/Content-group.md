@@ -18,15 +18,15 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Content block segmented ]]
  - [[ Content group banner ]]
- - [[ Content group cards ]]
  - [[ Content group pictograms ]]
- - [[ Feature card block medium ]]
+ - [[ Content group cards ]]
  - [[ Content group simple ]]
+ - [[ Feature card block medium ]]
 
 
 <br />
@@ -34,7 +34,7 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

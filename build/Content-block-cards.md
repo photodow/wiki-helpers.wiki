@@ -18,7 +18,7 @@
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Content block card static ]]
@@ -29,7 +29,7 @@
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

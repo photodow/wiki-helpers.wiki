@@ -17,12 +17,12 @@ The [[Callout]] component is a core component meant to offset and call attention
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Callout media ]]
  - [[ Callout data ]]
  - [[ Callout quote ]]
+ - [[ Callout media ]]
 
 
 <br />
@@ -30,7 +30,7 @@ The [[Callout]] component is a core component meant to offset and call attention
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (3)</summary><br />
 
 

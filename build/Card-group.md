@@ -19,11 +19,11 @@
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Content block cards ]]
  - [[ Card section ]]
+ - [[ Content block cards ]]
  - [[ Content group cards ]]
 
 
@@ -32,7 +32,7 @@
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

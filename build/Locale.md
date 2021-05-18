@@ -17,7 +17,7 @@ The Locale service manages calls to the Region list API <sup>[[r2](#resources)]<
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Translation ]]

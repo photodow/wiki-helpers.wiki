@@ -17,7 +17,7 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Callout quote ]]
@@ -28,7 +28,7 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

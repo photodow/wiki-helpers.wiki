@@ -17,7 +17,7 @@ The [[Mega menu]] is a component that is used in tandem with the [[Masthead L0]]
 > ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Re-evaluate dependency list
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Masthead L0 ]]

@@ -18,7 +18,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Logo grid ]]
@@ -31,7 +31,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (3)</summary><br />
 
 

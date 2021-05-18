@@ -20,7 +20,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Content block media ]]
@@ -32,7 +32,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

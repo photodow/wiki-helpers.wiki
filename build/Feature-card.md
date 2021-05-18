@@ -17,7 +17,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Feature card block medium ]]
@@ -28,7 +28,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

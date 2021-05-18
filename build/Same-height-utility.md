@@ -15,7 +15,7 @@ The Same Height Utility is a DOM height detection utility that will determine th
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Card group ]]

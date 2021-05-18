@@ -18,16 +18,16 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Content item ]]
- - [[ Lead space block ]]
- - [[ Lead space ]]
  - [[ Content group simple ]]
+ - [[ Content item ]]
+ - [[ Lead space ]]
+ - [[ Lead space block ]]
 
 
 <br />
@@ -35,7 +35,7 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

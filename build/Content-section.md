@@ -18,7 +18,7 @@ The [[Content section]] is a core component that can be used as a section level 
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ CTA section ]]
@@ -32,7 +32,7 @@ The [[Content section]] is a core component that can be used as a section level 
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

@@ -18,15 +18,15 @@ By default, this utility will use Carbon Classes and strips out extraneous HTML 
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Footnotes ]]
  - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item ]]
- - [[ Content item horizontal ]]
  - [[ Card ]]
+ - [[ Content item horizontal ]]
 
 
 <br />

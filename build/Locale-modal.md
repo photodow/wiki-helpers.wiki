@@ -22,7 +22,7 @@ The [[Locale modal]] is a step by step interface that guides the user through se
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Locale change banner ]]

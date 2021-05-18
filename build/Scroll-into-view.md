@@ -17,7 +17,7 @@ The scroll into view utility tracks the viewable area within the browser window 
 <!-- usedby start open="true" --><!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

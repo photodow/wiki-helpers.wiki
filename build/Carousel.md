@@ -18,7 +18,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Card section carousel ]]
@@ -29,7 +29,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

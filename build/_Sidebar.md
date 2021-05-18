@@ -1,28 +1,8 @@
 — [[Home]]  
 — [[Resources]]
 
-<!-- categories start open="false" -->
+<!-- categories start open="false" group="Design only, Feature flag, Layout component, Service, UI component, Under construction, Utility" -->
 <details>
-  <summary><strong>Design guideline drafts</strong> (7)</summary>
-
-- [[ 2x Grid formula ]]
-- [[ Character count standards ]]
-- [[ Expressive Theme: research ]]
-- [[ General best practices ]]
-- [[ Glossary ]]
-- [[ Type sizes and spacing ]]
-- [[ [WIP] Content model ]]
-
-
-
-</details><details>
-  <summary><strong>Design office hours</strong> (1)</summary>
-
-- [[ Design Office Hours ]]
-
-
-
-</details><details>
   <summary><strong>Design only</strong> (9)</summary>
 
 - [[ Accordion ]]
@@ -88,17 +68,6 @@
 
 
 </details><details>
-  <summary><strong>Publishing guidelines</strong> (5)</summary>
-
-- [[ 2020 website content publishing process ]]
-- [[ Carbon for IBM.com Production guidelines ]]
-- [[ Markdown cheatsheet ]]
-- [[ Publishing tips and tricks ]]
-- [[ fs template ]]
-
-
-
-</details><details>
   <summary><strong>Service</strong> (2)</summary>
 
 - [[ Locale ]]
@@ -156,6 +125,29 @@
 - [[ Same height utility ]]
 - [[ Scroll animations ]]
 - [[ Scroll into view ]]
+
+
+
+</details>
+<!-- categories end -->
+
+
+<!-- categories start open="false" group="Design guidlines drafts, Design office hours, Publishing guidelines" -->
+<details>
+  <summary><strong>Design office hours</strong> (1)</summary>
+
+- [[ Design Office Hours ]]
+
+
+
+</details><details>
+  <summary><strong>Publishing guidelines</strong> (5)</summary>
+
+- [[ 2020 website content publishing process ]]
+- [[ Carbon for IBM.com Production guidelines ]]
+- [[ Markdown cheatsheet ]]
+- [[ Publishing tips and tricks ]]
+- [[ fs template ]]
 
 
 

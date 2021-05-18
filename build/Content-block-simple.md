@@ -20,7 +20,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Callout media ]]
@@ -31,7 +31,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

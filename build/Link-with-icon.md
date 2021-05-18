@@ -18,11 +18,11 @@ The [[Link with icon]] is a Carbon link <sup>[[r2](#resources)]</sup> that inclu
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card ]]
  - [[ CTA ]]
+ - [[ Card ]]
  - [[ Locale modal ]]
 
 

@@ -17,7 +17,7 @@ The [[Card in card]] component decorates our [[Card]] component, and provides [[
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Card group ]]

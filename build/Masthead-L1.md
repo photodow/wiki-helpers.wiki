@@ -21,7 +21,7 @@ The [[Masthead L1]] component is an optional navigational pattern for IBM.com th
 > ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Dependency list needs to be re-evaluated
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Masthead ]]

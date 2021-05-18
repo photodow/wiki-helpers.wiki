@@ -26,11 +26,11 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 > ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Re-evaluate [[Lightbox media viewer]] dependency
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ CTA ]]
  - [[ Card link ]]
+ - [[ CTA ]]
  - [[ Feature card ]]
 
 
@@ -39,7 +39,7 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (11)</summary><br />
 
 

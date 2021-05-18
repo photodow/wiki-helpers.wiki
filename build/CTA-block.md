@@ -21,7 +21,7 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 </details>
 
 <!-- usedby start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Content block headlines ]]
@@ -33,7 +33,7 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
+<details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
