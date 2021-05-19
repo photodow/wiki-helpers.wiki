@@ -3,7 +3,7 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [DGC Design Office Hours is a time reserved for makers of IBM.com to ask, share, and discuss design.](#user-content-dgc-design-office-hours-is-a-time-reserved-for-makers-of-ibm-com-to-ask-share-and-discuss-design)
+- [DGC Design Office Hours is a time reserved for makers of IBM.com to ask, share, and discuss design.](#user-content-dgc-design-office-hours-is-a-time-reserved-for-makers-of-ibmcom-to-ask-share-and-discuss-design)
   - [Best practices for consideration when signing up](#user-content-best-practices-for-consideration-when-signing-up)
   - [Why join Design Office Hours?](#user-content-why-join-design-office-hours)
   - [What will the Design Office Hours covers?](#user-content-what-will-the-design-office-hours-covers)

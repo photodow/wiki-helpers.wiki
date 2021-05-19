@@ -5,7 +5,7 @@
 
 - [IBM Design Language, commonly IDL](#user-content-ibm-design-language-commonly-idl)
 - [Carbon Design System, commonly Carbon](#user-content-carbon-design-system-commonly-carbon)
-- [IBM.com Library](#user-content-ibm-com-library)
+- [IBM.com Library](#user-content-ibmcom-library)
 - [Expressive Theme](#user-content-expressive-theme)
 - [Digital Design System squad](#user-content-digital-design-system-squad)
 - [Elements](#user-content-elements)
@@ -15,7 +15,7 @@
   - [Examples of components](#user-content-examples-of-components)
   - [Examples of what are not components](#user-content-examples-of-what-are-not-components)
 - [Carbon components (also core components)](#user-content-carbon-components-also-core-components)
-- [IBM.com components](#user-content-ibm-com-components)
+- [IBM.com components](#user-content-ibmcom-components)
 - [Layout components (formerly layout patterns)](#user-content-layout-components-formerly-layout-patterns)
 - [Functional compoments](#user-content-functional-compoments)
 - [Patterns](#user-content-patterns)

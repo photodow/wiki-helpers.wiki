@@ -20,9 +20,9 @@ The Layout core component helps us to layout our different components with a mor
 <details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
+ - [[ Content block ]]
  - [[ Content group banner ]]
  - [[ Content section ]]
- - [[ Content block ]]
  - [[ Table of contents ]]
 
 
