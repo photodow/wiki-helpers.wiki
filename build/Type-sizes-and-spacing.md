@@ -5,7 +5,7 @@
 
 - [Type paring](#type-paring)
 - [Link pairing](#link-pairing)
-  - [The source file for the above specs is here.](#the-source-file-for-the-above-specs-is-here-)
+  - [The source file for the above specs is here.](#the-source-file-for-the-above-specs-is-here)
 
 
 <br />

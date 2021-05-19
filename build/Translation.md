@@ -22,9 +22,9 @@ The translation service fetches and stores data in an efficient way, mutates it 
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Footer ]]
- - [[ Leaving ibm ]]
  - [[ Masthead L0 ]]
+ - [[ Leaving ibm ]]
+ - [[ Footer ]]
 
 
 <br />

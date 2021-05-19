@@ -12,7 +12,7 @@
     - [3. Developers](#3-developers)
     - [4. Business analyst](#4-business-analyst)
   - [General workforce within the industry](#general-workforce-within-the-industry)
-- [Accessibility is not just about color contrast and color blindness. It's also about age, vision, cognitive abilities.](#accessibility-is-not-just-about-color-contrast-and-color-blindness-it-s-also-about-age-vision-cognitive-abilities-)
+- [Accessibility is not just about color contrast and color blindness. It's also about age, vision, cognitive abilities.](#accessibility-is-not-just-about-color-contrast-and-color-blindness-it-s-also-about-age-vision-cognitive-abilities)
 - [Base type size](#base-type-size)
   - [General web resources](#general-web-resources)
     - [Desktop, 104PPI at 23 inches](#desktop-104ppi-at-23-inches)

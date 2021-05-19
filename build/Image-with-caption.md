@@ -24,10 +24,10 @@ This component wraps the responsive [[Image]] component we’ve built and provid
  - [[ CTA block ]]
  - [[ Content block simple ]]
  - [[ Content block segmented ]]
- - [[ Content item ]]
- - [[ Lead space block ]]
- - [[ Lead space ]]
  - [[ Content group simple ]]
+ - [[ Content item ]]
+ - [[ Lead space ]]
+ - [[ Lead space block ]]
 
 
 <br />

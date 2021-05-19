@@ -5,7 +5,7 @@
 
 - [Character count sizes](#character-count-sizes)
 - [Translation conversion table](#translation-conversion-table)
-- [Example texts (Lorem ipsum)](#example-texts-lorem-ipsum-)
+- [Example texts (Lorem ipsum)](#example-texts-lorem-ipsum)
 
 
 <br />
