@@ -21,9 +21,9 @@ The [[Link with icon]] is a Carbon link <sup>[[r2](#resources)]</sup> that inclu
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card ]]
- - [[ Locale modal ]]
  - [[ CTA ]]
+ - [[ Locale modal ]]
+ - [[ Card ]]
 
 
 <br />
