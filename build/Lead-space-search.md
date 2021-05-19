@@ -10,14 +10,14 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [1. Level 1](#11)
-  - [1.1 Level 2](#112)
-    - [Logic](#)
-    - [States](#)
-    - [Data](#)
-    - [Code](#)
-    - [Visual example](#)
-  - [Callout examples](#)
+- [1. Level 1](#1level1)
+  - [1.1 Level 2](#11level2)
+    - [Logic](#logic)
+    - [States](#states)
+    - [Data](#data)
+    - [Code](#code)
+    - [Visual example](#visualexample)
+  - [Callout examples](#calloutexamples)
 
 
 <br />

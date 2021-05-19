@@ -3,9 +3,9 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Character count sizes](#)
-- [Translation conversion table](#)
-- [Example texts (Lorem ipsum)](#)
+- [Character count sizes](#charactercountsizes)
+- [Translation conversion table](#translationconversiontable)
+- [Example texts (Lorem ipsum)](#exampletextsloremipsum)
 
 
 <br />

@@ -23,10 +23,10 @@ The [[Content item]] component is a commonly used structure and style of content
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[ CTA block ]]
  - [[ Content block card static ]]
  - [[ Content block simple ]]
  - [[ Content block segmented ]]
+ - [[ CTA block ]]
  - [[ Content group simple ]]
  - [[ Pictogram item ]]
 

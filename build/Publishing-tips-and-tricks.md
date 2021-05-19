@@ -3,11 +3,11 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Linking to an anchor on the same page:](#)
-- [How to open a destination page in a new window](#)
-- [How to create em dash with markdown](#)
-- [Applying grid to images and content](#)
-- [Adding a horizontal rule](#)
+- [Linking to an anchor on the same page:](#linkingtoananchoronthesamepage)
+- [How to open a destination page in a new window](#howtoopenadestinationpageinanewwindow)
+- [How to create em dash with markdown](#howtocreateemdashwithmarkdown)
+- [Applying grid to images and content](#applyinggridtoimagesandcontent)
+- [Adding a horizontal rule](#addingahorizontalrule)
 
 
 <br />
