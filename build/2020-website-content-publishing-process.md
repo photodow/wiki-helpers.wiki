@@ -3,7 +3,7 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [This is the standard publishing process for the IBM.com Library website](#thisisthestandardpublishingprocessfortheibmcomlibrarywebsite)
+- [This is the standard publishing process for the IBM.com Library website](#this-is-the-standard-publishing-process-for-the-ibm-com-library-website)
 - [Resources](#resources)
 - [Timeline](#timeline)
 - [Process](#process)

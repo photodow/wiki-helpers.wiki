@@ -10,14 +10,14 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [1. Level 1](#1level1)
-  - [1.1 Level 2](#11level2)
+- [1. Level 1](#1-level-1)
+  - [1.1 Level 2](#1-1-level-2)
     - [Logic](#logic)
     - [States](#states)
     - [Data](#data)
     - [Code](#code)
-    - [Visual example](#visualexample)
-  - [Callout examples](#calloutexamples)
+    - [Visual example](#visual-example)
+  - [Callout examples](#callout-examples)
 
 
 <br />
