@@ -21,13 +21,13 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 <details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
+ - [[ Content block segmented ]]
  - [[ CTA block ]]
  - [[ Content block simple ]]
- - [[ Content block segmented ]]
- - [[ Content group simple ]]
  - [[ Content item ]]
- - [[ Lead space ]]
  - [[ Lead space block ]]
+ - [[ Lead space ]]
+ - [[ Content group simple ]]
 
 
 <br />
