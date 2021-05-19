@@ -20,9 +20,9 @@ The [[Callout]] component is a core component meant to offset and call attention
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Callout data ]]
- - [[ Callout media ]]
  - [[ Callout quote ]]
+ - [[ Callout media ]]
+ - [[ Callout data ]]
 
 
 <br />
