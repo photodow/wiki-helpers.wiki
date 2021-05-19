@@ -3,12 +3,12 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Heading & paragraph styles](#-&--)
+- [Heading & paragraph styles](#)
 - [Images](#)
   - [Caption](#)
 - [Lists](#)
 - [Tables](#)
-- [Code & syntax highlighting](#-&--)
+- [Code & syntax highlighting](#)
 
 
 <br />
