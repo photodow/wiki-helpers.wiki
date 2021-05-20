@@ -6,7 +6,9 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->5<!-- dependencyCount end -->)</summary><br />
@@ -21,11 +23,11 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Content block headlines ]]
  - [[ CTA section ]]
+ - [[ Content block headlines ]]
 
 
 <br />
@@ -33,7 +35,7 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

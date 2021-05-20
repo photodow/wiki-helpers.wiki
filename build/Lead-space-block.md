@@ -6,7 +6,9 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -20,7 +22,7 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Lead space search ]]
@@ -30,7 +32,9 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

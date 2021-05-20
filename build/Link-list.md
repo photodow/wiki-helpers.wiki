@@ -6,7 +6,9 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -17,15 +19,15 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[ Content block ]]
- - [[ Content group banner ]]
- - [[ Content item horizontal ]]
- - [[ Lead space block ]]
- - [[ Link list section ]]
  - [[ CTA block ]]
+ - [[ Content block ]]
+ - [[ Content item horizontal ]]
+ - [[ Content group banner ]]
+ - [[ Link list section ]]
+ - [[ Lead space block ]]
 
 
 <br />
@@ -33,7 +35,7 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

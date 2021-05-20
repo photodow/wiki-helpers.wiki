@@ -1,6 +1,6 @@
 
-<!-- toc start -->
-<details open="true">
+<!-- toc start open="false" -->
+<details>
   <summary><strong>Table of contents</strong></summary><br />
 
 - [Character count sizes](#user-content-character-count-sizes)
@@ -59,4 +59,6 @@ Note:This is the official statementabout string length calculation for translati
 
 ---
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->

@@ -6,7 +6,9 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -17,7 +19,7 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ CTA ]]
@@ -31,7 +33,7 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

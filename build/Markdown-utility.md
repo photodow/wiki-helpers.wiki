@@ -9,7 +9,9 @@ By default, this utility will use Carbon Classes and strips out extraneous HTML 
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="false">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
@@ -18,22 +20,24 @@ By default, this utility will use Carbon Classes and strips out extraneous HTML 
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Footnotes ]]
  - [[ Content block ]]
+ - [[ Content group ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Card ]]
- - [[ Content group ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

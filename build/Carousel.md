@@ -6,7 +6,9 @@ The [[Carousel]] component is a reusable component that can be used in various d
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -18,7 +20,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Card section carousel ]]
@@ -29,7 +31,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

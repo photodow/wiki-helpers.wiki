@@ -6,7 +6,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->8<!-- dependencyCount end -->)</summary><br />
@@ -24,20 +26,20 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (11)</summary><br />
 
- - [[ Card group ]]
  - [[ Card section carousel ]]
+ - [[ Card group ]]
  - [[ Content block ]]
- - [[ Content item ]]
+ - [[ Content group ]]
  - [[ Content section ]]
- - [[ Feature card block large ]]
+ - [[ Content item ]]
  - [[ Card in card ]]
  - [[ Link list ]]
- - [[ Quote ]]
  - [[ Masthead L0 ]]
- - [[ Content group ]]
+ - [[ Quote ]]
+ - [[ Feature card block large ]]
 
 
 <br />
@@ -45,7 +47,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (8)</summary><br />
 
 
