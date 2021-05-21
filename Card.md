@@ -31,8 +31,8 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card link ]]
  - [[ CTA ]]
+ - [[ Card link ]]
  - [[ Feature card ]]
 
 

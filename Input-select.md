@@ -30,16 +30,7 @@
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details open="true">
-  <summary><strong>Used by</strong> (1)</summary><br />
-
- - [[ Filter group ]]
-
-
-<br />
-</details>
-<!-- usedby end -->
+<!-- usedby start open="true" --><!-- usedby end -->
 
 <!-- backlinks start open="true" -->
 

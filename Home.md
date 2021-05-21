@@ -1,4 +1,4 @@
-# Welcome to the Carbon for IBM.com website wiki!
+# Welcome to the Carbon for IBM.com website wiki! asdf
 
 This is a companion space for the official Carbon for IBM.com website. 
 
@@ -164,8 +164,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 - [[ Filter group ]]
 - [[ Filter panel ]]
+- [[ Input select ]]
 - [[ Lead space search ]]
-- [[ Single select ]]
 
 
 

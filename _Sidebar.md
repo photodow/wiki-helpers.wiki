@@ -165,8 +165,8 @@
 
 - [[ Filter group ]]
 - [[ Filter panel ]]
+- [[ Input select ]]
 - [[ Lead space search ]]
-- [[ Single select ]]
 
 
 
