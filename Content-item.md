@@ -15,9 +15,9 @@ The [[Content item]] component is a commonly used structure and style of content
 - [1. Heading](#user-content-1-heading)
 - [2. Media](#user-content-2-media)
 - [3. Copy](#user-content-3-copy)
-  - [Ignored properties](#user-content-ignored-properties)
+      - [Ignored properties](#user-content-ignored-properties)
 - [4. CTA](#user-content-4-cta)
-  - [Properties and values](#user-content-properties-and-values)
+      - [Properties and values](#user-content-properties-and-values)
 
 
 <br />
@@ -39,8 +39,8 @@ The [[Content item]] component is a commonly used structure and style of content
 <details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[ Content block card static ]]
  - [[ CTA block ]]
+ - [[ Content block card static ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
