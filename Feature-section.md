@@ -2,17 +2,20 @@
 `Layout component`
 <!-- category end -->
 
-The [[Feature card block large]] is a decorator component and consists of an [[image]], heading, copy, and [[CTA]]. 
+[[Feature section]] takes up the full 16 columns of the grid, and presents content and a [[CTA]] using a static [[Feature card]] allowing for this component to stand out with its imagery and feature its content.
+
+![image](https://user-images.githubusercontent.com/3793636/121033180-92058800-c771-11eb-8177-44d1528147dd.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start -->
 
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
 
+- [[Feature card]]
 - [[CTA]]
 
 <br />
@@ -28,7 +31,7 @@ The [[Feature card block large]] is a decorator component and consists of an [[i
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
-- r1: [Box folder](https://ibm.ent.box.com/folder/110327688617)
+- r1: [Box folder](https://ibm.ent.box.com/folder/137684054266)
 
 <br />
 </details>

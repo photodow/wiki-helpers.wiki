@@ -4,6 +4,8 @@
 
 The [[Callout]] component is a core component meant to offset and call attention to a piece of content within the page by setting it apart using a high-contrast moment.
 
+![image](https://user-images.githubusercontent.com/3793636/119080864-76a02c00-b9c0-11eb-86a7-b26a03922223.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" -->
@@ -13,7 +15,7 @@ The [[Callout]] component is a core component meant to offset and call attention
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- Carbon 2x Grid <sup>[[r2](#resources)]</sup>
+- [[Carbon 2x grid]]
 
 <br />
 </details>
@@ -55,7 +57,6 @@ The [[Callout]] component is a core component meant to offset and call attention
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/110530875791)
-- r2: [Carbon 2x Grid](https://www.carbondesignsystem.com/guidelines/2x-grid/overview/)
 
 <br />
 </details>

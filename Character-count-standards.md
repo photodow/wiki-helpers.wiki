@@ -1,6 +1,6 @@
 
-<!-- toc start open="false" -->
-<details>
+<!-- toc start -->
+<details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
 - [Character count sizes](#user-content-character-count-sizes)

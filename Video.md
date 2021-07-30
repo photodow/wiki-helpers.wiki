@@ -1,29 +1,49 @@
-<!-- category start -->
+`core` <!-- category start -->
 `UI component`
 <!-- category end -->
 
-The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resources)]</sup>, as well as an initial state that includes either a poster image with corresponding meta data where the user clicks to view the video, or an inline link with meta data where the user clicks and will open a [[Lightbox media viewer]] with the embedded Kaltura player <sup>[[r2](#resources)]</sup>.
+The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resources)]</sup> to play video either on page or in [[Lightbox media viewer]]. Video allows custom override of all content returned by the [[Video service]] except video duration.
 
-> ![image](https://user-images.githubusercontent.com/3793636/117874180-493bdb80-b266-11eb-8945-dde0d95431d6.png) Should this component be broken down, and depend on the [[video service]]?
+
+![video-inline](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/f12785fc-4133-4ac0-a959-4c5fb2fdfa0b)
 
 <hr width="40%" />
 
 <!-- toc start open="true" -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
 
+- [1. Caption](#user-content-1-caption)
+  - [Logic](#user-content-logic)
+- [2. Poster image](#user-content-2-poster-image)
+  - [Logic](#user-content-logic)
+  - [Events](#user-content-events)
+  - [Properties & values](#user-content-properties-values)
+- [3. Lightbox media viewer](#user-content-3-lightbox-media-viewer)
+  - [3.A Heading](#user-content-3a-heading)
+    - [Logic](#user-content-logic)
+  - [3.B Copy](#user-content-3b-copy)
+    - [Logic](#user-content-logic)
+
+
+<br />
+</details>
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
 
+- [[Video service]]
 - [[Lightbox media viewer]]
-- Kaltura player
+- [[Image]]
+- Kaltura player <sup>[[r2](#resources)]</sup>
 
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details open="true">
-  <summary><strong>Used by</strong> (6)</summary><br />
+<!-- usedby start -->
+<details>
+  <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
@@ -31,22 +51,39 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
  - [[ Content group simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
+ - [[ Lightbox media viewer ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" -->
-<details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (10)</summary><br />
 
+
+**[[ CTA ]]** (1)
+- <a href="CTA#:~:text=within%20the%20Lightbox%20media%20viewer%20to%20play%20the%20Video">...within the Lightbox media viewer to play the ***Video***</a>
 
 **[[ Content block simple ]]** (1)
 - <a href="Content-block-simple#:~:text=optional%20media%20(Image%20with%20caption%20or%20Video)%20and%20ends%20with%20a">...optional media (Image with caption or ***Video***) and ends with a</a>
 
 **[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=optional%20media%20item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the%20children">...optional media item (Image with caption or ***Video***) and Content items within the children...</a>
+
+**[[ Content item ]]** (2)
+- <a href="Content-item#:~:text=option%20to%20use%20either%20Image%20with%20caption%20or%20Video">...option to use either Image with caption or ***Video***</a>
+- <a href="Content-item#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
+
+**[[ Content section ]]** (1)
+- <a href="Content-section#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
+
+**[[ Lightbox media viewer ]]** (4)
+- <a href="Lightbox-media-viewer#:~:text=an%20Image%20or%20Video%20depending%20on%20what%20the%20adopters">an Image or ***Video*** depending on what the adopters</a>
+- <a href="Lightbox-media-viewer#:~:text=%602.1.2%60%20%7C%20Video%20%60ID%60%20%7C%20If%20a">`2.1.2` | ***Video*** `ID` | If a</a>
+- <a href="Lightbox-media-viewer#:~:text=%60ID%60%20%7C%20If%20a%20Video%20%60ID%60%20is%20provided%20use%20the%20Video%20service%20to">`ID` | If a ***Video*** `ID` is provided use the Video service to...</a>
+- <a href="Lightbox-media-viewer#:~:text=is%20provided%20use%20the%20Video%20service%20to%20get%20Video%20data%20and%20render">...is provided use the Video service to get ***Video*** data and render</a>
 
 
 <br />
@@ -57,7 +94,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
-- r1: [Box folder](https://ibm.ent.box.com/folder/108837570522)
+- r1: [Box folder](https://ibm.box.com/s/9q7rdj73m32hufcw1xwl1td6nr88rghm)
 - r2: [Kaltura player](http://player.kaltura.com/docs/api)
 
 <br />
@@ -65,6 +102,77 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <hr width="40%" />
 
-<br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+### 1. Caption
+`optional` `string`
+
+###### Logic
+
+| | Condition | Description |
+|:--- |:--------- |:----------- |
+| `1.1` | `undefined (default)` |Caption prefilled by [[Video service]]'s provided name. |
+| `1.2` | `String` provided | Adding a custom caption overrides the API call. |
+
+> Duration is appended after string of text in parenthesis. (e.g. `caption string (duration)`)
+
+<br />[Back to top](#wiki-wrapper)<br /><br /><br />
+
+### 2. Poster image
+`required` `component`
+
+###### Logic
+
+| | Condition | Description |
+|:--- |:--------- |:----------- |
+| `2.1` | `undefined (default)` | Poster [[Image]] <sup>[[2](#2-poster-image)]</sup> prefilled by [[Video service]]'s provided image. |
+| `2.1` | [[Image]] | Adding a custom Poster [[Image]] <sup>[[2](#2-poster-image)]</sup> overrides the API call. |
+
+###### Events
+
+| | Events | Description |
+|:--- |:------ |:----------- |
+| `2.3` | `onClick` | Plays video when clicked |  
+
+
+###### Properties & values
+
+| | Name | Description |
+|:-- |:----- |:----- |
+| `2.4` | `playing-mode` | `Inline (default)` replaces Poster [[Image]] <sup>[[2](#2-poster-image)]</sup>.<br /> `Lightbox` opens [[Lightbox media viewer]] <sup>[[3](#3-lightbox-media-viewer)]</sup>. |  
+| `2.5` | `aspect-ratio` | `16x9 (default)`, `9x16`, `2x1`, `1x2`, `4x3`, `3x4`, `1x1` |
+
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See [[Image]] for more information.
+
+<br />[Back to top](#wiki-wrapper)<br /><br /><br />
+
+
+### 3. Lightbox media viewer
+`optional` `component`
+
+<img src="https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/34415287-2c8a-486e-98e5-a2d26cc47f12" width="400px" />
+
+#### 3.A Heading
+
+`optional` `string`
+
+##### Logic
+
+| | Condition | Description |
+|:-- |:--------- |:----------- |
+| `3.A.2` | if `string` provided | Pass the `string` to [[Lightbox media viewer]] to override `heading` |
+
+
+#### 3.B Copy
+
+`optional` `string`
+
+##### Logic
+
+| | Condition | Description |
+|:-- |:--------- |:----------- |
+| `3.A.2` | if `string` provided | Pass the `string` to [[Lightbox media viewer]] to override `copy` |
+
+
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See [[Lightbox media viewer]] for more information.
+
+<br />[Back to top](#wiki-wrapper)<br /><br /><br />

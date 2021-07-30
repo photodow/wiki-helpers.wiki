@@ -10,7 +10,7 @@ The Same Height Utility is a DOM height detection utility that will determine th
 
 <!-- toc end -->
 
-<details open="false">
+<details>
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />

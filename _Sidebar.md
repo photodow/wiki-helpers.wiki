@@ -1,17 +1,16 @@
-— [[Home]]  
-— [[Resources]]
+- [[Home]]  
+- [[Resources]]
 
 ## Website guidelines
 <!-- categories start open="false" group="Design guideline drafts, Design office hours, Publishing guidelines" -->
 <details>
-  <summary><strong>Design guideline drafts</strong> (7)</summary>
+  <summary><strong>Design guideline drafts</strong> (6)</summary>
 
 - [[ 2x Grid formula ]]
 - [[ Character count standards ]]
 - [[ Expressive Theme: research ]]
 - [[ General best practices ]]
 - [[ Glossary ]]
-- [[ Type sizes and spacing ]]
 - [[ [WIP] Content model ]]
 
 
@@ -40,7 +39,7 @@
 ## Functional specs
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (34)</summary>
+  <summary><strong>Layout component</strong> (35)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -50,6 +49,7 @@
 - [[ Card group ]]
 - [[ Card section carousel ]]
 - [[ Card section images ]]
+- [[ Card section offset ]]
 - [[ Card section simple ]]
 - [[ Card section ]]
 - [[ Content block cards ]]
@@ -67,10 +67,10 @@
 - [[ Content item horizontal ]]
 - [[ Content item ]]
 - [[ Content section ]]
-- [[ Feature card block large ]]
-- [[ Feature card block medium ]]
+- [[ Feature section ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
+- [[ Lead space search ]]
 - [[ Lead space ]]
 - [[ Link list section ]]
 - [[ Logo grid ]]
@@ -80,17 +80,19 @@
 
 
 </details><details>
-  <summary><strong>Service</strong> (2)</summary>
+  <summary><strong>Service</strong> (3)</summary>
 
 - [[ Locale ]]
 - [[ Translation ]]
+- [[ Video service ]]
 
 
 
 </details><details>
-  <summary><strong>UI component</strong> (27)</summary>
+  <summary><strong>UI component</strong> (32)</summary>
 
 - [[ Back to top ]]
+- [[ Background media ]]
 - [[ Button group ]]
 - [[ CTA ]]
 - [[ Card in card ]]
@@ -99,9 +101,12 @@
 - [[ Carousel ]]
 - [[ Expressive modal ]]
 - [[ Feature card ]]
+- [[ Filter group ]]
+- [[ Filter panel ]]
 - [[ Footer ]]
 - [[ Image with caption ]]
 - [[ Image ]]
+- [[ Input select ]]
 - [[ Leaving ibm ]]
 - [[ Lightbox media viewer ]]
 - [[ Link list ]]
@@ -113,6 +118,7 @@
 - [[ Mega menu ]]
 - [[ Pictogram item ]]
 - [[ Quote ]]
+- [[ Search typeahead ]]
 - [[ Tabs extended ]]
 - [[ Tag group ]]
 - [[ Tag link ]]
@@ -134,16 +140,39 @@
 <!-- categories end -->
 
 ## Additional components
-<!-- categories start open="false" group="Design only, Feature flag, Under construction" -->
+<!-- categories start open="false" group="Design only, Feature flag, Under construction, Carbon component" -->
 <details>
-  <summary><strong>Design only</strong> (9)</summary>
+  <summary><strong>Carbon component</strong> (16)</summary>
+
+- [[ Carbon 2x grid ]]
+- [[ Carbon accordion ]]
+- [[ Carbon breadcrumb ]]
+- [[ Carbon button ]]
+- [[ Carbon checkbox ]]
+- [[ Carbon form label ]]
+- [[ Carbon icons ]]
+- [[ Carbon link ]]
+- [[ Carbon modal ]]
+- [[ Carbon notification ]]
+- [[ Carbon pagination ]]
+- [[ Carbon pictograms ]]
+- [[ Carbon search ]]
+- [[ Carbon tabs ]]
+- [[ Carbon tag ]]
+- [[ Carbon tile ]]
+
+
+
+</details><details>
+  <summary><strong>Design only</strong> (10)</summary>
 
 - [[ Accordion ]]
 - [[ Audio player ]]
+- [[ Content block accordion ]]
 - [[ Cookies ]]
 - [[ FPO images ]]
 - [[ Footnotes ]]
-- [[ Horizontal rules ]]
+- [[ Horizontal rule ]]
 - [[ Landscape notification ]]
 - [[ Locale change banner ]]
 - [[ Site feedback ]]
@@ -151,22 +180,11 @@
 
 
 </details><details>
-  <summary><strong>Feature flag</strong> (4)</summary>
+  <summary><strong>Feature flag</strong> (3)</summary>
 
 - [[ Callout data ]]
-- [[ Content block accordion ]]
 - [[ Content block card static ]]
 - [[ Content block headlines ]]
-
-
-
-</details><details>
-  <summary><strong>Under construction</strong> (4)</summary>
-
-- [[ Filter group ]]
-- [[ Filter panel ]]
-- [[ Input select ]]
-- [[ Lead space search ]]
 
 
 

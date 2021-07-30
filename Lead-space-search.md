@@ -1,34 +1,24 @@
-<!-- category start -->
-`Under construction`
+`Decorator` <!-- category start -->
+`Layout component`
 <!-- category end -->
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) In progress and needs to be placed correctly
+The [[Lead space search]] is in the same family of our other Lead space components. It combines the [[Lead space block]], and the [[search typeahead]] components to embed search into the content of your page.
+
+![image](https://user-images.githubusercontent.com/3793636/119161919-6b301d80-ba1f-11eb-8ca3-27a3f20542c3.png)
 
 <hr width="40%" />
 
 <!-- toc start open="true" -->
-<details open="true">
-  <summary><strong>Table of contents</strong></summary><br />
 
-- [1. Level 1](#user-content-1-level-1)
-  - [1.1 Level 2](#user-content-11-level-2)
-    - [Logic](#user-content-logic)
-    - [States](#user-content-states)
-    - [Data](#user-content-data)
-    - [Code](#user-content-code)
-    - [Visual example](#user-content-visual-example)
-  - [Callout examples](#user-content-callout-examples)
-
-
-<br />
-</details>
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
 
 - [[Lead space block]]
-- Carbon search <sup>[[r2](#resources)]</sup>
+- [[Search typeahead]]
+- [[Tag group]]
+- [[Carbon breadcrumb]]
 
 <br />
 </details>
@@ -44,7 +34,6 @@
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/137098284291)
-- r2: [Carbon search](https://www.carbondesignsystem.com/components/search/usage/)
 
 <br />
 </details>
@@ -54,68 +43,3 @@
 <br />
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
-
-
-{{Overview image | full width}}
-
-### 1. Level 1
-
-Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
-
-{{Scoped image | resize}}
-
-
-#### 1.1 Level 2
-Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
-
-{{Scoped image | resize}}
-
-###### Logic
-
-|        | condition  | description  |
-|:-------|:-----------|:-------------|
-| `1.1`  |            |              |
-|        |            |              |
-|        |            |              |
-
-###### States
-
-|   | condition   | value  |
-|:--|:------------|:-------|
-|   | `default`   |        |
-|   | `:hover`    |        |
-|   | `:focus`    |        |
-|   | `:active`   |        |
-|   | `:visited`  |        |
-
-###### Data
-
-|              | data  | type  | default  |
-|:-------------|:------|:------|:---------|
-| `required`   |       |       |          |
-|              |       |       |          |
-|              |       |       |          |
-
-###### Code
-
-```javascript
-function example () { ... }
-```
-
-###### Visual example
-
-{{example image | thumbnail}}  
-
-
-<br />[Back to top](#wiki-wrapper)<br /><br /><br />
-
-
-
-
-### Callout examples
-
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  Check something out <sup>[[r1](#resources)]</sup>
-
-> ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Identify a blocker
-
-> ![image](https://user-images.githubusercontent.com/3793636/117874180-493bdb80-b266-11eb-8945-dde0d95431d6.png) Add a question / note

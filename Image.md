@@ -4,6 +4,8 @@
 
 The [[Image]] component is a wrapper that at its base adds an image to the page. It allows adopters to pass in multiple images it can render depending on the various breakpoints standardizing the image data model.
 
+![image](https://user-images.githubusercontent.com/3793636/119055904-6c196e80-b98f-11eb-98fb-0cda87182535.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" -->
@@ -14,18 +16,22 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
 
 - `<picture>` <sup>[[r2](#resources)]</sup>
-- Carbon 2x grid <sup>[[r3](#resources)]</sup>
+- [[Carbon 2x grid]]
 
 <br />
 </details>
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (7)</summary><br />
 
+ - [[ Data model ]]
  - [[ Logo grid ]]
+ - [[ Background media ]]
  - [[ Card ]]
  - [[ Image with caption ]]
+ - [[ Lightbox media viewer ]]
+ - [[ Video ]]
 
 
 <br />
@@ -34,7 +40,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (3)</summary><br />
+  <summary><strong>Back links</strong> (10)</summary><br />
 
 
 **[[ Card in card ]]** (1)
@@ -43,8 +49,21 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 **[[ Card ]]** (1)
 - <a href="Card#:~:text=tile%2C%20or%20Card%20link%20with%20or%20without%20an%20Image%20and%20just%20an%20icon%20for%20its%20call%20to">...tile, or Card link with or without an ***Image*** and just an icon for its call to</a>
 
+**[[ Data model ]]** (1)
+- <a href="Data model#:~:text=%60image%60%20%7C%20Image">`image`         | ***Image***</a>
+
 **[[ Image with caption ]]** (1)
 - <a href="Image-with-caption#:~:text=component%20wraps%20the%20responsive%20Image%20component%20we%E2%80%99ve%20built%20and%20provides%20it%20with%20a">component wraps the responsive ***Image*** component we’ve built and provides it with a...</a>
+
+**[[ Lightbox media viewer ]]** (3)
+- <a href="Lightbox-media-viewer#:~:text=an%20Image%20or%20Video%20depending%20on%20what%20the%20adopters">an ***Image*** or Video depending on what the adopters...</a>
+- <a href="Lightbox-media-viewer#:~:text=%602.1.1%60%20%7C%20Image%20%7C%20If%20an">`2.1.1` | ***Image***  | If an</a>
+- <a href="Lightbox-media-viewer#:~:text=%7C%20If%20an%20Image%20is%20provided%2C%20render%20it%20as%20the%20main%20media%20piece.">| If an ***Image*** is provided, render it as the main media piece....</a>
+
+**[[ Video ]]** (3)
+- <a href="Video#:~:text=%602.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E%20prefilled%20by">`2.1` | `undefined (default)` | Poster ***Image*** <sup>2](#2-poster-image)]</sup> prefilled by...</a>
+- <a href="Video#:~:text=%7C%20%60Inline%20(default)%60%20replaces%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E.%3Cbr%20%2F%3E">...| `Inline (default)` replaces Poster ***Image*** <sup>2](#2-poster-image)]</sup>.<br />...</a>
+- <a href="Video#:~:text=See%20Image%20for%20more">...See ***Image*** for more</a>
 
 
 <br />
@@ -57,7 +76,6 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/94834513317)
 - r2: [`<picture>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)
-- r3: [Carbon 2x grid](https://www.carbondesignsystem.com/guidelines/2x-grid/overview/)
 
 <br />
 </details>

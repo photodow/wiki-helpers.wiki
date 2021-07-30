@@ -10,7 +10,7 @@ The scroll into view utility tracks the viewable area within the browser window 
 
 <!-- toc end -->
 
-<details open="false">
+<details>
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />

@@ -1,8 +1,10 @@
 `Decorator` <!-- category start -->
-`Layout component`
+`UI component`
 <!-- category end -->
 
-The [[Feature card block medium]] utilizes the [[Content Group]] and includes a single [[Feature card]]. The design intent for this component is a way to guide the user to more information about the content they are looking at.
+[[Search typeahead]] brings together [[Carbon search]] and the [[Search typeahead service]] to provide this reusable search component with typeahead functionality.
+
+![image](https://user-images.githubusercontent.com/3793636/119173730-43e04d00-ba2d-11eb-8a8d-0c8e6e3aec39.png)
 
 <hr width="40%" />
 
@@ -13,17 +15,18 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
 
-- [[Content group]]
-- [[Feature card]]
+- [[Carbon search]]
+- [[Search typeahead service]]
 
 <br />
 </details>
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (1)</summary><br />
+  <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ CTA ]]
+ - [[ Lead space search ]]
+ - [[ Masthead L0 ]]
 
 
 <br />
@@ -31,23 +34,14 @@ The [[Feature card block medium]] utilizes the [[Content Group]] and includes a 
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
 
-
-**[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block%20medium%20CTA">...group simple, and ends with an optional ***Feature card block medium*** CTA</a>
-
-
-<br />
-</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
-- r1: [Box folder](https://ibm.ent.box.com/folder/94763747291)
+- r1: [Box folder](https://ibm.ent.box.com/folder/137924368899)
 
 <br />
 </details>

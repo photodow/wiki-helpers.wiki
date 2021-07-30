@@ -4,6 +4,8 @@
 
 This component wraps the responsive [[Image]] component we’ve built and provides it with a caption, and option to zoom in to see a larger and clearer version of the image.
 
+![image](https://user-images.githubusercontent.com/3793636/119055861-599f3500-b98f-11eb-9a48-ec5f06fe2ffc.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" -->
@@ -27,9 +29,9 @@ This component wraps the responsive [[Image]] component we’ve built and provid
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
+ - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
- - [[ Lead space ]]
 
 
 <br />
@@ -38,7 +40,7 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
 **[[ Content block simple ]]** (1)
@@ -46,6 +48,10 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 
 **[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=group%2C%20which%20includes%20an%20optional%20media%20item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the">...group, which includes an optional media item (***Image with caption*** or Video) and Content items within the...</a>
+
+**[[ Content item ]]** (2)
+- <a href="Content-item#:~:text=the%20adopter%20with%20option%20to%20use%20either%20Image%20with%20caption%20or%20Video">the adopter with option to use either ***Image with caption*** or Video</a>
+- <a href="Content-item#:~:text=See%20Image%20with%20caption%20for%20more">...See ***Image with caption*** for more</a>
 
 
 <br />

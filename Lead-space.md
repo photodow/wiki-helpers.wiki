@@ -4,6 +4,8 @@
 
 The [[Lead space]] is a top-level component section that appears at the beginning of a page. 
 
+![image](https://user-images.githubusercontent.com/3793636/119085174-da2e5780-b9c8-11eb-83f4-556226ebf683.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" -->
@@ -13,9 +15,9 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
 
-- [[Image with caption]]
 - [[Button group]]
 - [[Tag group]]
+- [[Carbon breadcrumb]]
 
 <br />
 </details>
@@ -23,7 +25,16 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 <!-- usedby start open="true" --><!-- usedby end -->
 
 <!-- backlinks start open="true" -->
+<details open="true">
+  <summary><strong>Back links</strong> (1)</summary><br />
 
+
+**[[ Card section offset ]]** (1)
+- <a href="Card-section-offset#:~:text=provides%20a%20visual%20break%20in%20content%20similar%20to%20a%20Lead%20space%20featuring%20additional%20resources%20via%20a%20CTA%2C">...provides a visual break in content similar to a ***Lead space*** featuring additional resources via a CTA,...</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>

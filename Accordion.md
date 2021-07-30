@@ -4,6 +4,8 @@
 
 The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[r2](#resources)]</sup>. It holds unique styling and functionality changes to the core component while we try to contribute these updates back to Carbon.
 
+![image](https://user-images.githubusercontent.com/3793636/119144936-c86fa300-ba0e-11eb-929b-a051752e4995.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" -->
@@ -13,7 +15,7 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- Carbon accordion <sup>[[r2](#resources)]</sup>
+- [[Carbon accordion]]
 
 <br />
 </details>
@@ -53,7 +55,6 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/119040241002)
-- r2: [Carbon accordion](https://www.carbondesignsystem.com/components/accordion/usage/)
 
 <br />
 </details>

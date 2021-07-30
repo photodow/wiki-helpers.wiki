@@ -4,6 +4,8 @@
 
 [[Card link]] is a decorates [[Card]] by prescribing a specific data content and visual pattern.
 
+![image](https://user-images.githubusercontent.com/3793636/119054629-936f3c00-b98d-11eb-9bf4-655cda81584f.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" -->
@@ -32,8 +34,13 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
+
+**[[ CTA ]]** (3)
+- <a href="CTA#:~:text=card%20link%20CTA%20style%20is%20a%20small%20Card%20link%20that%20can%20be%20used%20at%20higher%20levels%20within%20the">card link CTA style is a small ***Card link*** that can be used at higher levels within the...</a>
+- <a href="CTA#:~:text=%7C%20Set%20the%20data%20model%20and%20component%20to%20use%3A%20Card%20link">...| Set the data model and component to use: ***Card link***</a>
+- <a href="CTA#:~:text=See%20Card%20link">...See ***Card link***</a>
 
 **[[ Card ]]** (1)
 - <a href="Card#:~:text=Most%20often%20it%20is%20used%20as%20a%20clickable%20tile%2C%20or%20Card%20link%20with%20or%20without%20an%20Image%20and%20just%20an%20icon">...Most often it is used as a clickable tile, or ***Card link*** with or without an Image and just an icon...</a>

@@ -1,21 +1,18 @@
-# Welcome to the Carbon for IBM.com website wiki! asdf
+# Welcome to the Carbon for IBM.com website wiki!
 
-This is a companion space for the official Carbon for IBM.com website. 
-
-We currently have two sections here:
+This is a companion space for the official Carbon for IBM.com website.
 
 ## 📑 Design guideline drafts
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
 <!-- categories start title="Index" type="titleContent" open="false" group="Design guideline drafts" -->
-##### Index  (7)
+##### Index  (6)
 
 - [[ 2x Grid formula ]]
 - [[ Character count standards ]]
 - [[ Expressive Theme: research ]]
 - [[ General best practices ]]
 - [[ Glossary ]]
-- [[ Type sizes and spacing ]]
 - [[ [WIP] Content model ]]
 
 
@@ -39,7 +36,6 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 <!-- categories end -->
 
 ## Design office hours
-
 <!-- categories start title="Index" type="titleContent" open="false" group="Design office hours" -->
 ##### Index  (1)
 
@@ -51,7 +47,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Functional specs
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (34)
+##### Layout component  (35)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -61,6 +57,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Card group ]]
 - [[ Card section carousel ]]
 - [[ Card section images ]]
+- [[ Card section offset ]]
 - [[ Card section simple ]]
 - [[ Card section ]]
 - [[ Content block cards ]]
@@ -78,10 +75,10 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Content item horizontal ]]
 - [[ Content item ]]
 - [[ Content section ]]
-- [[ Feature card block large ]]
-- [[ Feature card block medium ]]
+- [[ Feature section ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
+- [[ Lead space search ]]
 - [[ Lead space ]]
 - [[ Link list section ]]
 - [[ Logo grid ]]
@@ -89,15 +86,17 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Tabs extended media ]]
 
 
-##### Service  (2)
+##### Service  (3)
 
 - [[ Locale ]]
 - [[ Translation ]]
+- [[ Video service ]]
 
 
-##### UI component  (27)
+##### UI component  (32)
 
 - [[ Back to top ]]
+- [[ Background media ]]
 - [[ Button group ]]
 - [[ CTA ]]
 - [[ Card in card ]]
@@ -106,9 +105,12 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Carousel ]]
 - [[ Expressive modal ]]
 - [[ Feature card ]]
+- [[ Filter group ]]
+- [[ Filter panel ]]
 - [[ Footer ]]
 - [[ Image with caption ]]
 - [[ Image ]]
+- [[ Input select ]]
 - [[ Leaving ibm ]]
 - [[ Lightbox media viewer ]]
 - [[ Link list ]]
@@ -120,6 +122,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Mega menu ]]
 - [[ Pictogram item ]]
 - [[ Quote ]]
+- [[ Search typeahead ]]
 - [[ Tabs extended ]]
 - [[ Tag group ]]
 - [[ Tag link ]]
@@ -138,34 +141,46 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 <!-- categories end -->
 
 ## Additional components
-<!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction" -->
-##### Design only  (9)
+<!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction, Carbon component" -->
+##### Carbon component  (16)
+
+- [[ Carbon 2x grid ]]
+- [[ Carbon accordion ]]
+- [[ Carbon breadcrumb ]]
+- [[ Carbon button ]]
+- [[ Carbon checkbox ]]
+- [[ Carbon form label ]]
+- [[ Carbon icons ]]
+- [[ Carbon link ]]
+- [[ Carbon modal ]]
+- [[ Carbon notification ]]
+- [[ Carbon pagination ]]
+- [[ Carbon pictograms ]]
+- [[ Carbon search ]]
+- [[ Carbon tabs ]]
+- [[ Carbon tag ]]
+- [[ Carbon tile ]]
+
+
+##### Design only  (10)
 
 - [[ Accordion ]]
 - [[ Audio player ]]
+- [[ Content block accordion ]]
 - [[ Cookies ]]
 - [[ FPO images ]]
 - [[ Footnotes ]]
-- [[ Horizontal rules ]]
+- [[ Horizontal rule ]]
 - [[ Landscape notification ]]
 - [[ Locale change banner ]]
 - [[ Site feedback ]]
 
 
-##### Feature flag  (4)
+##### Feature flag  (3)
 
 - [[ Callout data ]]
-- [[ Content block accordion ]]
 - [[ Content block card static ]]
 - [[ Content block headlines ]]
-
-
-##### Under construction  (4)
-
-- [[ Filter group ]]
-- [[ Filter panel ]]
-- [[ Input select ]]
-- [[ Lead space search ]]
 
 
 

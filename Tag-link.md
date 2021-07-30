@@ -2,7 +2,9 @@
 `UI component`
 <!-- category end -->
 
-[[Tag link]] is a short visually contained word or two. It usually indicates some sort of category that can be interacted with as a link or a button to take some sort of action upon (e.g. filtering). While heavily influenced by Carbon tag <sup>[[r2](#resources)]</sup>, this component deviates in functionality and some basic visual differences.
+[[Tag link]] is a short visually contained word or two. It usually indicates some sort of category that can be interacted with as a link or a button to take some sort of action upon (e.g. filtering). While heavily influenced by [[Carbon tag]], this component deviates in functionality and some basic visual differences.
+
+![image](https://user-images.githubusercontent.com/3793636/119057045-62910600-b991-11eb-9026-aff8fd543f0b.png)
 
 <hr width="40%" />
 
@@ -10,12 +12,8 @@
 
 <!-- toc end -->
 
-<details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
-
-- [[Component name 1]]
-- [[Component name 2]]
-- [[Component name 3]]
+<details>
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
 </details>
@@ -40,7 +38,6 @@
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/136507840813)
-- r2: [Carbon tag](https://ibm.ent.box.com/folder/136834919144)
 
 <br />
 </details>

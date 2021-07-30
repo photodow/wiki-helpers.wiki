@@ -2,7 +2,9 @@
 `UI component`
 <!-- category end -->
 
-The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> component and adds an opinionated hierarchy of content to it. Most often it is used as a clickable tile, or [[Card link]] with or without an [[Image]] and just an icon for its call to action.
+The [[Card]] component takes [[Carbon tile]] component and adds an opinionated hierarchy of content to it. Most often it is used as a clickable tile, or [[Card link]] with or without an [[Image]] and just an icon for its call to action.
+
+![image](https://user-images.githubusercontent.com/3793636/119054831-e8ab4d80-b98d-11eb-855c-6087be94bd33.png)
 
 <hr width="40%" />
 
@@ -13,14 +15,14 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->8<!-- dependencyCount end -->)</summary><br />
 
-- Carbon tile <sup>[[r2](#resources)]</sup>
+- [[Carbon tile]]
 - [[Link with icon]]
 - [[Tag group]]
 - [[Image]]
 - [[Lightbox media viewer]]
 - [[Markdown utility]]
-- Carbon icons <sup>[[r3](#resources)]</sup>
-- Carbon pictograms <sup>[[r4](#resources)]</sup>
+- [[Carbon icons]]
+- [[Carbon pictograms]]
 
 <br />
 </details>
@@ -42,8 +44,15 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (11)</summary><br />
+  <summary><strong>Back links</strong> (17)</summary><br />
 
+
+**[[ CTA ]]** (5)
+- <a href="CTA#:~:text=card%20CTA%20style%20is%20our%20generic%20Card%20that%20take%20various%20forms%20and%20content%20models%20for">card CTA style is our generic ***Card*** that take various forms and content models for...</a>
+- <a href="CTA#:~:text=various%20forms%20and%20content%20models%20for%20flexible%20Card">...various forms and content models for flexible ***Card***</a>
+- <a href="CTA#:~:text=%7C%20Set%20the%20data%20model%20and%20component%20to%20use%3A%20Card">...| Set the data model and component to use: ***Card***</a>
+- <a href="CTA#:~:text=See%20Card">...See ***Card***</a>
+- <a href="CTA#:~:text=feature%20CTA%20style%20is%20a%20larger%20version%20of%20Card%20with%20an%20image%20to%20really%20emphasize%20a%20specific">feature CTA style is a larger version of ***Card*** with an image to really emphasize a specific...</a>
 
 **[[ Card group ]]** (1)
 - <a href="Card-group#:~:text=that%20allows%20adopters%20to%20display%20multiple%20Card%20components%20together%20in%20a%20grid">...that allows adopters to display multiple ***Card*** components together in a grid</a>
@@ -58,6 +67,9 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
 **[[ Card section carousel ]]** (2)
 - <a href="Card-section-carousel#:~:text=section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single%20section%20decorator%20that%20is%20made%20up">...section, Carousel components, and CTA ***Card***s into a single section decorator that is made up...</a>
 - <a href="Card-section-carousel#:~:text=a%20single%20section%20decorator%20that%20is%20made%20up%20of%20Cards%20for%20the%20user%20to%20page">...a single section decorator that is made up of ***Card***s for the user to page</a>
+
+**[[ Card section offset ]]** (1)
+- <a href="Card-section-offset#:~:text=additional%20resources%20via%20a%20CTA%2C%20and%20Card">...additional resources via a CTA, and ***Card***</a>
 
 **[[ Card section ]]** (2)
 - <a href="Card-section#:~:text=section%20level%20component%20that%20displays%20a%20list%20of%20Cards%20with%20or%20without%20images.%20The%20left%20side%20container">...section level component that displays a list of ***Card***s with or without images. The left side container...</a>
@@ -80,9 +92,6 @@ The [[Card]] component takes Carbon’s core tile <sup>[[r2](#resources)]</sup> 
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/95514001950?s=hgvu48r1fv2ga2h0yn3qshrtxjc71vch)
-- r2: [Carbon tile](https://www.carbondesignsystem.com/components/tile/usage/)
-- r3: [Carbon icons](https://www.carbondesignsystem.com/guidelines/icons/library/)
-- r4: [Carbon pictograms](https://www.carbondesignsystem.com/guidelines/pictograms/library/)
 
 <br />
 </details>
